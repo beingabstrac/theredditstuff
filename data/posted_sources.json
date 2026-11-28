@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://texting/is-it-weird-to-text-someone-only-when-you-need-something",
+      "title": "Is it weird to text someone only when you need something?",
+      "buffer_post_id": "6b0b4f5e6deb644351e1f757",
+      "posted_at": "2026-11-28T22:02:06.916331+00:00"
+    },
+    {
       "source_url": "fallback://thoughtful-cheap-vs-expensive-lazy",
       "title": "Would you rather receive a thoughtful cheap gift or an expensive lazy one?",
       "buffer_post_id": "6b0b333d1a50ad4050626f53",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude for family to show up without calling first?",
       "buffer_post_id": "6aea62e210b188665aea53c9",
       "posted_at": "2026-11-03T22:40:35.138545+00:00"
-    },
-    {
-      "source_url": "procedural://roommates/927",
-      "title": "Should people be able to complain about dishes with a close friend roommate?",
-      "buffer_post_id": "6aea19622ea34807059cf52e",
-      "posted_at": "2026-11-03T17:26:58.997390+00:00"
     }
   ]
 }
