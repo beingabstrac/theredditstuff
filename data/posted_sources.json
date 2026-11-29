@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://friendship/1162",
+      "title": "Is it weird to ask before venting in a close friendship?",
+      "buffer_post_id": "6b0c4c98ccd88670280b251f",
+      "posted_at": "2026-11-29T16:02:32.377628+00:00"
+    },
+    {
       "source_url": "procedural://shopping/1161",
       "title": "Should people be able to block an aisle in a busy store?",
       "buffer_post_id": "6b0c306ff3fb620256385ea2",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to pull back after one weird moment before anything serious happens?",
       "buffer_post_id": "6aeb80d57631b8ab98c11ea5",
       "posted_at": "2026-11-04T19:00:38.082737+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/is-it-weird-to-bring-your-own-food-to-someone-house",
-      "title": "Is it weird to bring your own food to someone house?",
-      "buffer_post_id": "6aeb1a81e687890159747057",
-      "posted_at": "2026-11-04T11:44:02.083694+00:00"
     }
   ]
 }
