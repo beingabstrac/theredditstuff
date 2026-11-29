@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://family-show-up-without-calling",
+      "title": "Is it rude for family to show up without calling first?",
+      "buffer_post_id": "6b0ba3e66deb6443510270d8",
+      "posted_at": "2026-11-29T04:02:46.308253+00:00"
+    },
+    {
       "source_url": "curated://roommates/would-you-move-out-over-a-roommate-who-never-cleans",
       "title": "Would you move out over a roommate who never cleans?",
       "buffer_post_id": "6b0b881664285fb33754b870",
@@ -1193,12 +1199,6 @@
       "title": "Would you date someone who is always late?",
       "buffer_post_id": "6aeaaa8b69ad1ef03b75b68d",
       "posted_at": "2026-11-04T03:46:19.162400+00:00"
-    },
-    {
-      "source_url": "procedural://family/928",
-      "title": "Is it weird to not answer calls immediately when they mean well?",
-      "buffer_post_id": "6aea630110b188665aea5988",
-      "posted_at": "2026-11-03T22:41:05.178817+00:00"
     }
   ]
 }
