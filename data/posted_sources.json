@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/would-you-move-out-over-a-roommate-who-never-cleans",
+      "title": "Would you move out over a roommate who never cleans?",
+      "buffer_post_id": "6b0b881664285fb33754b870",
+      "posted_at": "2026-11-29T02:04:06.486718+00:00"
+    },
+    {
       "source_url": "curated://texting/is-it-weird-to-text-someone-only-when-you-need-something",
       "title": "Is it weird to text someone only when you need something?",
       "buffer_post_id": "6b0b4f5e6deb644351e1f757",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to not answer calls immediately when they mean well?",
       "buffer_post_id": "6aea630110b188665aea5988",
       "posted_at": "2026-11-03T22:41:05.178817+00:00"
-    },
-    {
-      "source_url": "fallback://family-show-up-without-calling",
-      "title": "Is it rude for family to show up without calling first?",
-      "buffer_post_id": "6aea62e210b188665aea53c9",
-      "posted_at": "2026-11-03T22:40:35.138545+00:00"
     }
   ]
 }
