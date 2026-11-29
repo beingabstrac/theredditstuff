@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://etiquette/1158",
+      "title": "Is it rude to cancel by text at someone house?",
+      "buffer_post_id": "6b0bdc2c247644ad4c3c9e94",
+      "posted_at": "2026-11-29T08:02:52.815977+00:00"
+    },
+    {
       "source_url": "fallback://family-show-up-without-calling",
       "title": "Is it rude for family to show up without calling first?",
       "buffer_post_id": "6b0ba3e66deb6443510270d8",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to keep some friendships private from your partner?",
       "buffer_post_id": "6aeaaaa887b7c6d24c8b5279",
       "posted_at": "2026-11-04T03:46:49.040643+00:00"
-    },
-    {
-      "source_url": "curated://dating/would-you-date-someone-who-is-always-late",
-      "title": "Would you date someone who is always late?",
-      "buffer_post_id": "6aeaaa8b69ad1ef03b75b68d",
-      "posted_at": "2026-11-04T03:46:19.162400+00:00"
     }
   ]
 }
