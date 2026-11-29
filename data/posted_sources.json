@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://money/is-splitting-every-bill-exactly-fair-or-annoying",
+      "title": "Is splitting every bill exactly fair or annoying?",
+      "buffer_post_id": "6b0c84d13e3c740122e0b5ba",
+      "posted_at": "2026-11-29T20:02:25.117889+00:00"
+    },
+    {
       "source_url": "procedural://friendship/1162",
       "title": "Is it weird to ask before venting in a close friendship?",
       "buffer_post_id": "6b0c4c98ccd88670280b251f",
@@ -1193,12 +1199,6 @@
       "title": "Would you judge someone for choosing to pull back after one weird moment before anything serious happens?",
       "buffer_post_id": "6aeb80f5ff365be0286eabe4",
       "posted_at": "2026-11-04T19:01:09.768355+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/931",
-      "title": "Is it normal to pull back after one weird moment before anything serious happens?",
-      "buffer_post_id": "6aeb80d57631b8ab98c11ea5",
-      "posted_at": "2026-11-04T19:00:38.082737+00:00"
     }
   ]
 }
