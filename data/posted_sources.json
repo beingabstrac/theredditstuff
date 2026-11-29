@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://shopping/1161",
+      "title": "Should people be able to block an aisle in a busy store?",
+      "buffer_post_id": "6b0c306ff3fb620256385ea2",
+      "posted_at": "2026-11-29T14:02:23.406758+00:00"
+    },
+    {
       "source_url": "procedural://red_flags/1159",
       "title": "Is it normal to notice how someone treats staff when meeting someone new?",
       "buffer_post_id": "6b0bf81fb0c89c1e601a041e",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to bring your own food to someone house?",
       "buffer_post_id": "6aeb1a81e687890159747057",
       "posted_at": "2026-11-04T11:44:02.083694+00:00"
-    },
-    {
-      "source_url": "fallback://self-care-avoidance",
-      "title": "What do people call self-care that is actually avoidance?",
-      "buffer_post_id": "6aeb1a686e21919416d72d29",
-      "posted_at": "2026-11-04T11:43:36.356738+00:00"
     }
   ]
 }
