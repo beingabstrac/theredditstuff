@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://texting/is-it-rude-to-mute-a-group-chat-without-telling-anyone",
+      "title": "Is it rude to mute a group chat without telling anyone?",
+      "buffer_post_id": "6b0ca0eaccd886702833eff0",
+      "posted_at": "2026-11-29T22:02:18.715556+00:00"
+    },
+    {
       "source_url": "curated://money/is-splitting-every-bill-exactly-fair-or-annoying",
       "title": "Is splitting every bill exactly fair or annoying?",
       "buffer_post_id": "6b0c84d13e3c740122e0b5ba",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to pull back after one weird moment before anything serious happens?",
       "buffer_post_id": "6aeb811079e2b7f790e5edbe",
       "posted_at": "2026-11-04T19:01:36.896116+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/932",
-      "title": "Would you judge someone for choosing to pull back after one weird moment before anything serious happens?",
-      "buffer_post_id": "6aeb80f5ff365be0286eabe4",
-      "posted_at": "2026-11-04T19:01:09.768355+00:00"
     }
   ]
 }
