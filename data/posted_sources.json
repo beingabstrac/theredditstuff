@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://friendship/1174",
+      "title": "Is it weird to keep score of favors in a close friendship?",
+      "buffer_post_id": "6b0d9e13c60fbc46ed4f9ff8",
+      "posted_at": "2026-11-30T16:02:27.796970+00:00"
+    },
+    {
       "source_url": "curated://shopping/would-you-judge-someone-for-arguing-over-a-return",
       "title": "Would you judge someone for arguing over a return?",
       "buffer_post_id": "6b0d8208e3ada334c9cc3ded",
@@ -1193,12 +1199,6 @@
       "title": "Is it wrong to outgrow a friend quietly?",
       "buffer_post_id": "6aecc0c9eb7f28c390f77fcc",
       "posted_at": "2026-11-05T17:45:45.214844+00:00"
-    },
-    {
-      "source_url": "curated://friendship/should-friends-remember-small-details-about-your-life",
-      "title": "Should friends remember small details about your life?",
-      "buffer_post_id": "6aecc0a8d7d39142cf51e104",
-      "posted_at": "2026-11-05T17:45:12.475614+00:00"
     }
   ]
 }
