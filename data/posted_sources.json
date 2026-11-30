@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://family/1168",
+      "title": "Is it weird to not answer calls immediately with relatives?",
+      "buffer_post_id": "6b0cf585ccd88670285a9c1f",
+      "posted_at": "2026-11-30T04:03:18.058176+00:00"
+    },
+    {
       "source_url": "fallback://normal-house-weird-elsewhere",
       "title": "What is normal in your house but weird everywhere else?",
       "buffer_post_id": "6b0cd97dfdca5b489423e199",
@@ -1193,12 +1199,6 @@
       "title": "Would you rather know what people think of you or never care?",
       "buffer_post_id": "6aebcf8701b5398f879dcec0",
       "posted_at": "2026-11-05T00:36:23.766657+00:00"
-    },
-    {
-      "source_url": "fallback://early-or-on-time",
-      "title": "Would you rather always be early or always be exactly on time?",
-      "buffer_post_id": "6aebcf70e95790cd46a9c4d3",
-      "posted_at": "2026-11-05T00:36:01.106029+00:00"
     }
   ]
 }
