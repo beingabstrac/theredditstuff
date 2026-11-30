@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://texting/1177",
+      "title": "Is it normal to double text when the message is casual?",
+      "buffer_post_id": "6b0df26f34aeba7f3499495d",
+      "posted_at": "2026-11-30T22:02:24.161406+00:00"
+    },
+    {
       "source_url": "curated://money/is-it-fair-to-skip-a-birthday-dinner-because-it-costs-too-much",
       "title": "Is it fair to skip a birthday dinner because it costs too much?",
       "buffer_post_id": "6b0dd65ceff97df20c0ae1b4",
@@ -1193,12 +1199,6 @@
       "title": "Should friends wait until everyone has food before eating?",
       "buffer_post_id": "6aed0a7186fe9b837959a4c4",
       "posted_at": "2026-11-05T23:00:02.124012+00:00"
-    },
-    {
-      "source_url": "procedural://friendship/934",
-      "title": "Is it weird to keep score of favors when everyone is busy?",
-      "buffer_post_id": "6aecc0e8b943974e73160cbb",
-      "posted_at": "2026-11-05T17:46:16.191376+00:00"
     }
   ]
 }
