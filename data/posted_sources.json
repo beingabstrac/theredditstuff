@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://shopping/would-you-judge-someone-for-arguing-over-a-return",
+      "title": "Would you judge someone for arguing over a return?",
+      "buffer_post_id": "6b0d8208e3ada334c9cc3ded",
+      "posted_at": "2026-11-30T14:02:48.335494+00:00"
+    },
+    {
       "source_url": "procedural://red_flags/1171",
       "title": "Is it normal to pull back after one weird moment when meeting someone new?",
       "buffer_post_id": "6b0d49b23810c4125b83933b",
@@ -1193,12 +1199,6 @@
       "title": "Should friends remember small details about your life?",
       "buffer_post_id": "6aecc0a8d7d39142cf51e104",
       "posted_at": "2026-11-05T17:45:12.475614+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/933",
-      "title": "Should people be able to argue over a return if staff have to fix it?",
-      "buffer_post_id": "6aec415ce22643a987a5ad9b",
-      "posted_at": "2026-11-05T08:42:04.554761+00:00"
     }
   ]
 }
