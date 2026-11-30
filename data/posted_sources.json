@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://red_flags/1171",
+      "title": "Is it normal to pull back after one weird moment when meeting someone new?",
+      "buffer_post_id": "6b0d49b23810c4125b83933b",
+      "posted_at": "2026-11-30T10:02:27.013600+00:00"
+    },
+    {
       "source_url": "fallback://self-care-avoidance",
       "title": "What do people call self-care that is actually avoidance?",
       "buffer_post_id": "6b0d2dfc39c644af4295a4a2",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to argue over a return if staff have to fix it?",
       "buffer_post_id": "6aec415ce22643a987a5ad9b",
       "posted_at": "2026-11-05T08:42:04.554761+00:00"
-    },
-    {
-      "source_url": "curated://shopping/would-you-judge-someone-for-arguing-over-a-return",
-      "title": "Would you judge someone for arguing over a return?",
-      "buffer_post_id": "6aec413f80f7fd053705efbc",
-      "posted_at": "2026-11-05T08:41:36.049930+00:00"
     }
   ]
 }
