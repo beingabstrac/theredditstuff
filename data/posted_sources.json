@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://normal-house-weird-elsewhere",
+      "title": "What is normal in your house but weird everywhere else?",
+      "buffer_post_id": "6b0cd97dfdca5b489423e199",
+      "posted_at": "2026-11-30T02:03:41.474842+00:00"
+    },
+    {
       "source_url": "curated://texting/is-it-rude-to-mute-a-group-chat-without-telling-anyone",
       "title": "Is it rude to mute a group chat without telling anyone?",
       "buffer_post_id": "6b0ca0eaccd886702833eff0",
@@ -1193,12 +1199,6 @@
       "title": "Would you rather always be early or always be exactly on time?",
       "buffer_post_id": "6aebcf70e95790cd46a9c4d3",
       "posted_at": "2026-11-05T00:36:01.106029+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/933",
-      "title": "Should people be able to pull back after one weird moment before anything serious happens?",
-      "buffer_post_id": "6aeb811079e2b7f790e5edbe",
-      "posted_at": "2026-11-04T19:01:36.896116+00:00"
     }
   ]
 }
