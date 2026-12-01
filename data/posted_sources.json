@@ -1,6 +1,48 @@
 {
   "posted": [
     {
+      "source_url": "procedural://family/1186",
+      "title": "Is it weird to leave early with relatives?",
+      "buffer_post_id": "6b0f444f667b9591ece5c495",
+      "posted_at": "2026-12-01T22:03:59.263564+00:00"
+    },
+    {
+      "source_url": "procedural://family/1185",
+      "title": "Should people be able to leave early with relatives?",
+      "buffer_post_id": "6b0f4441667b9591ece5bf64",
+      "posted_at": "2026-12-01T22:03:45.232626+00:00"
+    },
+    {
+      "source_url": "procedural://family/1184",
+      "title": "Would you judge someone for choosing to leave early with relatives?",
+      "buffer_post_id": "6b0f4436a547c92df817b2eb",
+      "posted_at": "2026-12-01T22:03:34.953729+00:00"
+    },
+    {
+      "source_url": "procedural://family/1183",
+      "title": "Is it normal to leave early with relatives?",
+      "buffer_post_id": "6b0f442b4d8d8b8a733be3dc",
+      "posted_at": "2026-12-01T22:03:23.324806+00:00"
+    },
+    {
+      "source_url": "procedural://family/1182",
+      "title": "Is it rude to leave early with relatives?",
+      "buffer_post_id": "6b0f441ea547c92df817a5ef",
+      "posted_at": "2026-12-01T22:03:10.508029+00:00"
+    },
+    {
+      "source_url": "procedural://family/1181",
+      "title": "Would you say something if someone wanted to refuse a family favor with relatives?",
+      "buffer_post_id": "6b0f440e667b9591ece5a6ef",
+      "posted_at": "2026-12-01T22:02:54.999032+00:00"
+    },
+    {
+      "source_url": "procedural://family/1180",
+      "title": "Is it weird to refuse a family favor with relatives?",
+      "buffer_post_id": "6b0f43fe4d8d8b8a733bcd59",
+      "posted_at": "2026-12-01T22:02:39.002480+00:00"
+    },
+    {
       "source_url": "procedural://roommates/1179",
       "title": "Should people be able to avoid your roommate in a shared apartment?",
       "buffer_post_id": "6b0e2b2acc53e2ea4f3b3b9a",
@@ -1157,48 +1199,6 @@
       "title": "Would you judge someone for choosing to skip optional meetings when coworkers keep doing it?",
       "buffer_post_id": "6aee33e2af7e526d43dc7a98",
       "posted_at": "2026-11-06T20:09:06.701801+00:00"
-    },
-    {
-      "source_url": "curated://work/is-it-weird-when-coworkers-act-like-work-is-family",
-      "title": "Is it weird when coworkers act like work is family?",
-      "buffer_post_id": "6aee33ca9214322f68ac37db",
-      "posted_at": "2026-11-06T20:08:42.185888+00:00"
-    },
-    {
-      "source_url": "procedural://texting/938",
-      "title": "Would you judge someone for choosing to double text after making plans?",
-      "buffer_post_id": "6aedd54be45c1855cb3f1e77",
-      "posted_at": "2026-11-06T13:25:31.920034+00:00"
-    },
-    {
-      "source_url": "procedural://texting/937",
-      "title": "Is it normal to double text after making plans?",
-      "buffer_post_id": "6aedd5290b0f6e64a0c0423d",
-      "posted_at": "2026-11-06T13:24:57.394699+00:00"
-    },
-    {
-      "source_url": "curated://texting/is-replying-with-just-okay-rude",
-      "title": "Is replying with just okay rude?",
-      "buffer_post_id": "6aedd50e730edf821ad018a7",
-      "posted_at": "2026-11-06T13:24:30.469354+00:00"
-    },
-    {
-      "source_url": "fallback://refuse-lending-family-money",
-      "title": "Is it wrong to refuse lending money to family?",
-      "buffer_post_id": "6aed512a07f945cca93ca354",
-      "posted_at": "2026-11-06T04:01:46.865495+00:00"
-    },
-    {
-      "source_url": "fallback://ask-borrowed-money-back",
-      "title": "Is it rude to ask for borrowed money back?",
-      "buffer_post_id": "6aed510986fe9b83796f6654",
-      "posted_at": "2026-11-06T04:01:14.097123+00:00"
-    },
-    {
-      "source_url": "curated://restaurant/is-it-embarrassing-when-someone-complains-loudly-at-dinner",
-      "title": "Is it embarrassing when someone complains loudly at dinner?",
-      "buffer_post_id": "6aed0a85dbada656bedb0c4a",
-      "posted_at": "2026-11-05T23:00:22.314222+00:00"
     }
   ]
 }
