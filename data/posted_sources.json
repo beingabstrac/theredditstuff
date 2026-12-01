@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://roommates/1179",
+      "title": "Should people be able to avoid your roommate in a shared apartment?",
+      "buffer_post_id": "6b0e2b2acc53e2ea4f3b3b9a",
+      "posted_at": "2026-12-01T02:04:26.478220+00:00"
+    },
+    {
       "source_url": "procedural://texting/1177",
       "title": "Is it normal to double text when the message is casual?",
       "buffer_post_id": "6b0df26f34aeba7f3499495d",
@@ -1193,12 +1199,6 @@
       "title": "Is it embarrassing when someone complains loudly at dinner?",
       "buffer_post_id": "6aed0a85dbada656bedb0c4a",
       "posted_at": "2026-11-05T23:00:22.314222+00:00"
-    },
-    {
-      "source_url": "curated://restaurant/should-friends-wait-until-everyone-has-food-before-eating",
-      "title": "Should friends wait until everyone has food before eating?",
-      "buffer_post_id": "6aed0a7186fe9b837959a4c4",
-      "posted_at": "2026-11-05T23:00:02.124012+00:00"
     }
   ]
 }
