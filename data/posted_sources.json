@@ -1,6 +1,48 @@
 {
   "posted": [
     {
+      "source_url": "curated://dating/is-it-normal-to-keep-some-friendships-private-from-your-partner",
+      "title": "Is it normal to keep some friendships private from your partner?",
+      "buffer_post_id": "6b106b00449f50818d94d118",
+      "posted_at": "2026-12-02T19:01:21.075271+00:00"
+    },
+    {
+      "source_url": "curated://dating/would-you-tell-someone-their-dating-standards-are-unrealistic",
+      "title": "Would you tell someone their dating standards are unrealistic?",
+      "buffer_post_id": "6b106af67a7414e68f00357f",
+      "posted_at": "2026-12-02T19:01:10.890220+00:00"
+    },
+    {
+      "source_url": "curated://dating/is-it-rude-to-cancel-a-date-because-you-are-tired",
+      "title": "Is it rude to cancel a date because you are tired?",
+      "buffer_post_id": "6b106aec5cd4c1a29d22d1ed",
+      "posted_at": "2026-12-02T19:01:00.884533+00:00"
+    },
+    {
+      "source_url": "curated://dating/should-partners-have-access-to-each-other-social-media",
+      "title": "Should partners have access to each other social media?",
+      "buffer_post_id": "6b106ae35cd4c1a29d22c702",
+      "posted_at": "2026-12-02T19:00:51.455678+00:00"
+    },
+    {
+      "source_url": "curated://dating/is-checking-your-phone-on-a-date-a-dealbreaker",
+      "title": "Is checking your phone on a date a dealbreaker?",
+      "buffer_post_id": "6b106ad709c74135c0537959",
+      "posted_at": "2026-12-02T19:00:41.009086+00:00"
+    },
+    {
+      "source_url": "curated://dating/is-it-rude-to-split-the-bill-on-a-first-date",
+      "title": "Is it rude to split the bill on a first date?",
+      "buffer_post_id": "6b106ac588bcfaa28bbdea5f",
+      "posted_at": "2026-12-02T19:00:21.735476+00:00"
+    },
+    {
+      "source_url": "curated://dating/would-you-date-someone-who-is-always-late",
+      "title": "Would you date someone who is always late?",
+      "buffer_post_id": "6b106ab5ca8d3b6043f2c88d",
+      "posted_at": "2026-12-02T19:00:06.238182+00:00"
+    },
+    {
       "source_url": "procedural://family/1186",
       "title": "Is it weird to leave early with relatives?",
       "buffer_post_id": "6b0f444f667b9591ece5c495",
@@ -1157,48 +1199,6 @@
       "title": "Is an apology real if someone keeps explaining why they did it?",
       "buffer_post_id": "6aef7f6751492b796ef87024",
       "posted_at": "2026-11-07T19:43:35.214917+00:00"
-    },
-    {
-      "source_url": "fallback://tell-friend-partner-flirting",
-      "title": "Would you tell your friend if their partner was flirting with someone else?",
-      "buffer_post_id": "6aef371ed6bbae6fa191c5b1",
-      "posted_at": "2026-11-07T14:35:10.583958+00:00"
-    },
-    {
-      "source_url": "curated://dating/is-it-fair-to-need-alone-time-in-a-relationship",
-      "title": "Is it fair to need alone time in a relationship?",
-      "buffer_post_id": "6aef36df004e4879a760243d",
-      "posted_at": "2026-11-07T14:34:07.709131+00:00"
-    },
-    {
-      "source_url": "curated://family/is-it-fair-to-set-boundaries-with-relatives-who-mean-well",
-      "title": "Is it fair to set boundaries with relatives who mean well?",
-      "buffer_post_id": "6aeeda04d6bbae6fa171d9e2",
-      "posted_at": "2026-11-07T07:57:56.434891+00:00"
-    },
-    {
-      "source_url": "curated://family/is-it-wrong-to-skip-family-events-because-you-need-rest",
-      "title": "Is it wrong to skip family events because you need rest?",
-      "buffer_post_id": "6aeed9e9004e4879a73fb18a",
-      "posted_at": "2026-11-07T07:57:29.690560+00:00"
-    },
-    {
-      "source_url": "curated://roommates/would-you-label-your-food-in-a-shared-fridge",
-      "title": "Would you label your food in a shared fridge?",
-      "buffer_post_id": "6aee7e3ba7751de7c9bb8be2",
-      "posted_at": "2026-11-07T01:26:19.987073+00:00"
-    },
-    {
-      "source_url": "curated://roommates/should-roommates-ask-before-changing-the-thermostat",
-      "title": "Should roommates ask before changing the thermostat?",
-      "buffer_post_id": "6aee7e18af7e526d43f237e7",
-      "posted_at": "2026-11-07T01:25:44.185415+00:00"
-    },
-    {
-      "source_url": "procedural://work/938",
-      "title": "Would you judge someone for choosing to skip optional meetings when coworkers keep doing it?",
-      "buffer_post_id": "6aee33e2af7e526d43dc7a98",
-      "posted_at": "2026-11-06T20:09:06.701801+00:00"
     }
   ]
 }
