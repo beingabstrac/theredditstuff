@@ -1,6 +1,54 @@
 {
   "posted": [
     {
+      "source_url": "procedural://etiquette/1186",
+      "title": "Is it weird to ask why someone is quiet at someone house?",
+      "buffer_post_id": "6b11cf9eec832d74e3114220",
+      "posted_at": "2026-12-03T20:22:54.292631+00:00"
+    },
+    {
+      "source_url": "procedural://etiquette/1185",
+      "title": "Should people be able to ask why someone is quiet at someone house?",
+      "buffer_post_id": "6b11cf938ada793cf231285d",
+      "posted_at": "2026-12-03T20:22:43.234157+00:00"
+    },
+    {
+      "source_url": "procedural://etiquette/1184",
+      "title": "Would you judge someone for choosing to ask why someone is quiet at someone house?",
+      "buffer_post_id": "6b11cf878ada793cf2312280",
+      "posted_at": "2026-12-03T20:22:31.336271+00:00"
+    },
+    {
+      "source_url": "procedural://etiquette/1183",
+      "title": "Is it normal to ask why someone is quiet at someone house?",
+      "buffer_post_id": "6b11cf76ee1c4715d3f6791b",
+      "posted_at": "2026-12-03T20:22:14.767229+00:00"
+    },
+    {
+      "source_url": "procedural://etiquette/1182",
+      "title": "Is it rude to ask why someone is quiet at someone house?",
+      "buffer_post_id": "6b11cf659d07e0afd53577a3",
+      "posted_at": "2026-12-03T20:21:58.059031+00:00"
+    },
+    {
+      "source_url": "curated://etiquette/is-it-rude-to-ask-someone-why-they-are-quiet",
+      "title": "Is it rude to ask someone why they are quiet?",
+      "buffer_post_id": "6b11cf57ec832d74e31117de",
+      "posted_at": "2026-12-03T20:21:43.815024+00:00"
+    },
+    {
+      "source_url": "fallback://apology-with-explaining",
+      "title": "Is an apology real if someone keeps explaining why they did it?",
+      "buffer_post_id": "6b11cf483ba3b8707e2ea2bc",
+      "posted_at": "2026-12-03T20:21:28.837685+00:00"
+    },
+    {
+      "source_url": "curated://etiquette/is-it-weird-to-bring-your-own-food-to-someone-house",
+      "title": "Is it weird to bring your own food to someone house?",
+      "buffer_post_id": "6b11cf318ada793cf230ed26",
+      "posted_at": "2026-12-03T20:21:05.867315+00:00"
+    },
+    {
       "source_url": "curated://dating/is-it-normal-to-keep-some-friendships-private-from-your-partner",
       "title": "Is it normal to keep some friendships private from your partner?",
       "buffer_post_id": "6b106b00449f50818d94d118",
@@ -1151,54 +1199,6 @@
       "title": "Should friends invite partners to every plan?",
       "buffer_post_id": "6af0afb7562f2e6de9d0321e",
       "posted_at": "2026-11-08T17:21:59.576913+00:00"
-    },
-    {
-      "source_url": "curated://friendship/is-it-rude-to-stop-reaching-out-first-and-see-what-happens",
-      "title": "Is it rude to stop reaching out first and see what happens?",
-      "buffer_post_id": "6af0af9d9214322f68689472",
-      "posted_at": "2026-11-08T17:21:33.468782+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/945",
-      "title": "Should people be able to leave a cart behind if staff have to fix it?",
-      "buffer_post_id": "6af05457004e4879a7af8f59",
-      "posted_at": "2026-11-08T10:52:07.710955+00:00"
-    },
-    {
-      "source_url": "curated://shopping/is-it-rude-to-leave-unwanted-items-anywhere-in-a-store",
-      "title": "Is it rude to leave unwanted items anywhere in a store?",
-      "buffer_post_id": "6af0544151492b796e314f92",
-      "posted_at": "2026-11-08T10:51:45.969122+00:00"
-    },
-    {
-      "source_url": "curated://shopping/would-you-leave-a-store-if-the-music-is-too-loud",
-      "title": "Would you leave a store if the music is too loud?",
-      "buffer_post_id": "6af0542f004e4879a7af839f",
-      "posted_at": "2026-11-08T10:51:27.943637+00:00"
-    },
-    {
-      "source_url": "curated://would_you_rather/would-you-rather-have-one-perfect-friend-or-many-casual-friends",
-      "title": "Would you rather have one perfect friend or many casual friends?",
-      "buffer_post_id": "6aefe799004e4879a7928eca",
-      "posted_at": "2026-11-08T03:08:09.146973+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-behavior-makes-someone-seem-exhausting",
-      "title": "What behavior makes someone seem exhausting?",
-      "buffer_post_id": "6aefb0a6229bf05daf7c3dc2",
-      "posted_at": "2026-11-07T23:13:42.782442+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/is-it-rude-to-ask-someone-why-they-are-quiet",
-      "title": "Is it rude to ask someone why they are quiet?",
-      "buffer_post_id": "6aef7f8251492b796ef873e4",
-      "posted_at": "2026-11-07T19:44:03.018364+00:00"
-    },
-    {
-      "source_url": "fallback://apology-with-explaining",
-      "title": "Is an apology real if someone keeps explaining why they did it?",
-      "buffer_post_id": "6aef7f6751492b796ef87024",
-      "posted_at": "2026-11-07T19:43:35.214917+00:00"
     }
   ]
 }
