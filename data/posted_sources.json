@@ -1,6 +1,24 @@
 {
   "posted": [
     {
+      "source_url": "fallback://early-or-on-time",
+      "title": "Would you rather always be early or always be exactly on time?",
+      "buffer_post_id": "6b131c568375ebce2d7bc849",
+      "posted_at": "2026-12-04T20:02:30.455532+00:00"
+    },
+    {
+      "source_url": "curated://would_you_rather/would-you-rather-have-one-perfect-friend-or-many-casual-friends",
+      "title": "Would you rather have one perfect friend or many casual friends?",
+      "buffer_post_id": "6b131c2e1925655da3bde7d8",
+      "posted_at": "2026-12-04T20:01:51.118652+00:00"
+    },
+    {
+      "source_url": "curated://would_you_rather/would-you-rather-have-a-quiet-neighbor-or-a-helpful-neighbor",
+      "title": "Would you rather have a quiet neighbor or a helpful neighbor?",
+      "buffer_post_id": "6b131c1be6d8f4e4b9a55141",
+      "posted_at": "2026-12-04T20:01:31.620232+00:00"
+    },
+    {
       "source_url": "procedural://red_flags/1186",
       "title": "Is it weird to notice constant interrupting when meeting someone new?",
       "buffer_post_id": "6b129b7512ffb28ae13d7afa",
@@ -1181,24 +1199,6 @@
       "title": "Would you judge someone for choosing to mute work apps when coworkers keep doing it?",
       "buffer_post_id": "6af22a48398ae91929acf4fb",
       "posted_at": "2026-11-09T20:17:12.510559+00:00"
-    },
-    {
-      "source_url": "curated://work/should-meetings-have-to-prove-they-are-necessary",
-      "title": "Should meetings have to prove they are necessary?",
-      "buffer_post_id": "6af22a270606df2887a3447b",
-      "posted_at": "2026-11-09T20:16:39.981881+00:00"
-    },
-    {
-      "source_url": "curated://work/is-it-rude-to-leave-work-exactly-on-time",
-      "title": "Is it rude to leave work exactly on time?",
-      "buffer_post_id": "6af22a0a391eeaff33251aa0",
-      "posted_at": "2026-11-09T20:16:10.312132+00:00"
-    },
-    {
-      "source_url": "procedural://texting/949",
-      "title": "Is it normal to send dry replies after making plans?",
-      "buffer_post_id": "6af18950e44ddbb57c44b67e",
-      "posted_at": "2026-11-09T08:50:24.623890+00:00"
     }
   ]
 }
