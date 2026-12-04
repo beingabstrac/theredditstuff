@@ -1,6 +1,36 @@
 {
   "posted": [
     {
+      "source_url": "procedural://red_flags/1186",
+      "title": "Is it weird to notice constant interrupting when meeting someone new?",
+      "buffer_post_id": "6b129b7512ffb28ae13d7afa",
+      "posted_at": "2026-12-04T10:52:38.094735+00:00"
+    },
+    {
+      "source_url": "procedural://red_flags/1185",
+      "title": "Should people be able to notice constant interrupting when meeting someone new?",
+      "buffer_post_id": "6b129b6912ffb28ae13d78d3",
+      "posted_at": "2026-12-04T10:52:26.041022+00:00"
+    },
+    {
+      "source_url": "procedural://red_flags/1184",
+      "title": "Would you judge someone for choosing to notice constant interrupting when meeting someone new?",
+      "buffer_post_id": "6b129b5ea70c372f940d403e",
+      "posted_at": "2026-12-04T10:52:14.827832+00:00"
+    },
+    {
+      "source_url": "procedural://red_flags/1183",
+      "title": "Is it normal to notice constant interrupting when meeting someone new?",
+      "buffer_post_id": "6b129b536e4a4454e3b05e28",
+      "posted_at": "2026-12-04T10:52:03.791812+00:00"
+    },
+    {
+      "source_url": "curated://red_flags/what-behavior-makes-someone-seem-exhausting",
+      "title": "What behavior makes someone seem exhausting?",
+      "buffer_post_id": "6b129b48dfbb1593cdcf9ac4",
+      "posted_at": "2026-12-04T10:51:52.741411+00:00"
+    },
+    {
       "source_url": "procedural://etiquette/1186",
       "title": "Is it weird to ask why someone is quiet at someone house?",
       "buffer_post_id": "6b11cf9eec832d74e3114220",
@@ -1169,36 +1199,6 @@
       "title": "Is it normal to send dry replies after making plans?",
       "buffer_post_id": "6af18950e44ddbb57c44b67e",
       "posted_at": "2026-11-09T08:50:24.623890+00:00"
-    },
-    {
-      "source_url": "curated://texting/should-read-receipts-be-turned-off-by-default",
-      "title": "Should read receipts be turned off by default?",
-      "buffer_post_id": "6af189437522f65ac0d0a8ad",
-      "posted_at": "2026-11-09T08:50:11.928554+00:00"
-    },
-    {
-      "source_url": "curated://money/is-lending-small-amounts-of-money-to-friends-worth-the-risk",
-      "title": "Is lending small amounts of money to friends worth the risk?",
-      "buffer_post_id": "6af11f6251492b796e71542d",
-      "posted_at": "2026-11-09T01:18:26.285918+00:00"
-    },
-    {
-      "source_url": "fallback://free-food-or-rent",
-      "title": "Would you rather have free food forever or free rent forever?",
-      "buffer_post_id": "6af11f47004e4879a7f00329",
-      "posted_at": "2026-11-09T01:17:59.577011+00:00"
-    },
-    {
-      "source_url": "curated://restaurant/should-people-tip-more-if-they-make-a-mess",
-      "title": "Should people tip more if they make a mess?",
-      "buffer_post_id": "6af0e944d6bbae6fa11183ef",
-      "posted_at": "2026-11-08T21:27:32.962936+00:00"
-    },
-    {
-      "source_url": "curated://friendship/should-friends-invite-partners-to-every-plan",
-      "title": "Should friends invite partners to every plan?",
-      "buffer_post_id": "6af0afb7562f2e6de9d0321e",
-      "posted_at": "2026-11-08T17:21:59.576913+00:00"
     }
   ]
 }
