@@ -1,6 +1,18 @@
 {
   "posted": [
     {
+      "source_url": "curated://shopping/is-it-rude-to-leave-unwanted-items-anywhere-in-a-store",
+      "title": "Is it rude to leave unwanted items anywhere in a store?",
+      "buffer_post_id": "6b138118440ea31429573173",
+      "posted_at": "2026-12-05T03:12:24.776086+00:00"
+    },
+    {
+      "source_url": "curated://shopping/would-you-leave-a-store-if-the-music-is-too-loud",
+      "title": "Would you leave a store if the music is too loud?",
+      "buffer_post_id": "6b13810e791eaf0af248521a",
+      "posted_at": "2026-12-05T03:12:14.533614+00:00"
+    },
+    {
       "source_url": "fallback://early-or-on-time",
       "title": "Would you rather always be early or always be exactly on time?",
       "buffer_post_id": "6b131c568375ebce2d7bc849",
@@ -1187,18 +1199,6 @@
       "title": "Should family get free help just because they are family?",
       "buffer_post_id": "6af3069c5799f4c24ff2ee59",
       "posted_at": "2026-11-10T11:57:16.971968+00:00"
-    },
-    {
-      "source_url": "procedural://work/951",
-      "title": "Should people be able to mute work apps when coworkers keep doing it?",
-      "buffer_post_id": "6af22a5e0606df2887a35cb1",
-      "posted_at": "2026-11-09T20:17:34.782938+00:00"
-    },
-    {
-      "source_url": "procedural://work/950",
-      "title": "Would you judge someone for choosing to mute work apps when coworkers keep doing it?",
-      "buffer_post_id": "6af22a48398ae91929acf4fb",
-      "posted_at": "2026-11-09T20:17:12.510559+00:00"
     }
   ]
 }
