@@ -1,6 +1,30 @@
 {
   "posted": [
     {
+      "source_url": "curated://friendship/should-friends-invite-partners-to-every-plan",
+      "title": "Should friends invite partners to every plan?",
+      "buffer_post_id": "6b1407bd4720f928013da8d2",
+      "posted_at": "2026-12-05T12:46:53.612329+00:00"
+    },
+    {
+      "source_url": "curated://friendship/is-it-rude-to-stop-reaching-out-first-and-see-what-happens",
+      "title": "Is it rude to stop reaching out first and see what happens?",
+      "buffer_post_id": "6b1407b07e8037647708b396",
+      "posted_at": "2026-12-05T12:46:41.150363+00:00"
+    },
+    {
+      "source_url": "curated://friendship/should-friends-remember-small-details-about-your-life",
+      "title": "Should friends remember small details about your life?",
+      "buffer_post_id": "6b1407a14720f928013d9964",
+      "posted_at": "2026-12-05T12:46:25.497026+00:00"
+    },
+    {
+      "source_url": "curated://friendship/is-it-wrong-to-outgrow-a-friend-quietly",
+      "title": "Is it wrong to outgrow a friend quietly?",
+      "buffer_post_id": "6b1407971761efaf0030a956",
+      "posted_at": "2026-12-05T12:46:16.077307+00:00"
+    },
+    {
       "source_url": "curated://shopping/is-it-rude-to-leave-unwanted-items-anywhere-in-a-store",
       "title": "Is it rude to leave unwanted items anywhere in a store?",
       "buffer_post_id": "6b138118440ea31429573173",
@@ -1175,30 +1199,6 @@
       "title": "Would you say something if someone wanted to text after a date without making it a big deal?",
       "buffer_post_id": "6af36a6d42d1993c828e6a94",
       "posted_at": "2026-11-10T19:03:09.168285+00:00"
-    },
-    {
-      "source_url": "curated://dating/would-you-be-bothered-if-your-partner-liked-an-ex-post",
-      "title": "Would you be bothered if your partner liked an ex post?",
-      "buffer_post_id": "6af36a4c42d1993c828e5f2b",
-      "posted_at": "2026-11-10T19:02:36.566410+00:00"
-    },
-    {
-      "source_url": "procedural://family/952",
-      "title": "Is it weird to stop explaining every plan when they mean well?",
-      "buffer_post_id": "6af306d3b77a05a0562e6533",
-      "posted_at": "2026-11-10T11:58:11.326257+00:00"
-    },
-    {
-      "source_url": "curated://family/is-it-rude-to-leave-a-family-gathering-early",
-      "title": "Is it rude to leave a family gathering early?",
-      "buffer_post_id": "6af306b907659da4c6d74783",
-      "posted_at": "2026-11-10T11:57:45.143971+00:00"
-    },
-    {
-      "source_url": "curated://family/should-family-get-free-help-just-because-they-are-family",
-      "title": "Should family get free help just because they are family?",
-      "buffer_post_id": "6af3069c5799f4c24ff2ee59",
-      "posted_at": "2026-11-10T11:57:16.971968+00:00"
     }
   ]
 }
