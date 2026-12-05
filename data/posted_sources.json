@@ -1,6 +1,24 @@
 {
   "posted": [
     {
+      "source_url": "curated://restaurant/is-it-rude-to-ask-for-substitutions-at-a-busy-restaurant",
+      "title": "Is it rude to ask for substitutions at a busy restaurant?",
+      "buffer_post_id": "6b1484616f7991d6c5e613fc",
+      "posted_at": "2026-12-05T21:38:42.219451+00:00"
+    },
+    {
+      "source_url": "curated://restaurant/would-you-go-back-to-a-place-your-friend-hated",
+      "title": "Would you go back to a place your friend hated?",
+      "buffer_post_id": "6b1484571c202fc1dc27dff9",
+      "posted_at": "2026-12-05T21:38:31.600170+00:00"
+    },
+    {
+      "source_url": "curated://restaurant/should-friends-wait-until-everyone-has-food-before-eating",
+      "title": "Should friends wait until everyone has food before eating?",
+      "buffer_post_id": "6b14844d917a597feb5eef92",
+      "posted_at": "2026-12-05T21:38:21.604575+00:00"
+    },
+    {
       "source_url": "curated://friendship/should-friends-invite-partners-to-every-plan",
       "title": "Should friends invite partners to every plan?",
       "buffer_post_id": "6b1407bd4720f928013da8d2",
@@ -1181,24 +1199,6 @@
       "title": "What tiny behavior is an instant red flag?",
       "buffer_post_id": "6af428d427e91ec769be9c77",
       "posted_at": "2026-11-11T08:35:32.771399+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/should-you-tell-someone-they-have-food-in-their-teeth",
-      "title": "Should you tell someone they have food in their teeth?",
-      "buffer_post_id": "6af3b43fb1cf2566f7b7501f",
-      "posted_at": "2026-11-11T00:18:07.662845+00:00"
-    },
-    {
-      "source_url": "procedural://dating/954",
-      "title": "Is it rude to notice a small red flag without making it a big deal?",
-      "buffer_post_id": "6af36a8e736c651a43063ed4",
-      "posted_at": "2026-11-10T19:03:42.465396+00:00"
-    },
-    {
-      "source_url": "procedural://dating/953",
-      "title": "Would you say something if someone wanted to text after a date without making it a big deal?",
-      "buffer_post_id": "6af36a6d42d1993c828e6a94",
-      "posted_at": "2026-11-10T19:03:09.168285+00:00"
     }
   ]
 }
