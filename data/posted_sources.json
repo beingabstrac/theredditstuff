@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://free-food-or-rent",
+      "title": "Would you rather have free food forever or free rent forever?",
+      "buffer_post_id": "6b14cdda1c202fc1dc48dc09",
+      "posted_at": "2026-12-06T02:52:10.304119+00:00"
+    },
+    {
       "source_url": "curated://restaurant/is-it-rude-to-ask-for-substitutions-at-a-busy-restaurant",
       "title": "Is it rude to ask for substitutions at a busy restaurant?",
       "buffer_post_id": "6b1484616f7991d6c5e613fc",
@@ -1193,12 +1199,6 @@
       "title": "What small lie tells you a lot about someone?",
       "buffer_post_id": "6af428eadad19848c69857e9",
       "posted_at": "2026-11-11T08:35:54.601688+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-tiny-behavior-is-an-instant-red-flag",
-      "title": "What tiny behavior is an instant red flag?",
-      "buffer_post_id": "6af428d427e91ec769be9c77",
-      "posted_at": "2026-11-11T08:35:32.771399+00:00"
     }
   ]
 }
