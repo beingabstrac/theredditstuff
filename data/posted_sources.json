@@ -1,6 +1,24 @@
 {
   "posted": [
     {
+      "source_url": "curated://work/is-it-fair-to-say-no-to-last-minute-work",
+      "title": "Is it fair to say no to last minute work?",
+      "buffer_post_id": "6b15d4db5a62e4e01af132a0",
+      "posted_at": "2026-12-06T21:34:19.832862+00:00"
+    },
+    {
+      "source_url": "curated://work/should-coworkers-reply-during-lunch-breaks",
+      "title": "Should coworkers reply during lunch breaks?",
+      "buffer_post_id": "6b15d4d05a62e4e01af12e1a",
+      "posted_at": "2026-12-06T21:34:08.452751+00:00"
+    },
+    {
+      "source_url": "curated://work/is-it-rude-to-wear-headphones-at-work-all-day",
+      "title": "Is it rude to wear headphones at work all day?",
+      "buffer_post_id": "6b15d4c25a62e4e01af127e1",
+      "posted_at": "2026-12-06T21:33:54.816842+00:00"
+    },
+    {
       "source_url": "procedural://texting/1190",
       "title": "Would you judge someone for choosing to send dry replies when the message is casual?",
       "buffer_post_id": "6b1558b2b4760ec00e7c3f70",
@@ -1181,24 +1199,6 @@
       "title": "Is it weird when friends keep score of favors?",
       "buffer_post_id": "6af54477bc9f3773a1bfb0c0",
       "posted_at": "2026-11-12T04:45:43.546500+00:00"
-    },
-    {
-      "source_url": "curated://shopping/is-it-rude-to-browse-a-small-shop-and-buy-nothing",
-      "title": "Is it rude to browse a small shop and buy nothing?",
-      "buffer_post_id": "6af4ff09304f8985c471a7de",
-      "posted_at": "2026-11-11T23:49:29.559746+00:00"
-    },
-    {
-      "source_url": "curated://shopping/is-it-normal-to-compare-prices-in-front-of-friends",
-      "title": "Is it normal to compare prices in front of friends?",
-      "buffer_post_id": "6af4feebcb4c7286fdff6b03",
-      "posted_at": "2026-11-11T23:48:59.741277+00:00"
-    },
-    {
-      "source_url": "curated://would_you_rather/would-you-rather-always-be-overdressed-or-always-be-underdressed",
-      "title": "Would you rather always be overdressed or always be underdressed?",
-      "buffer_post_id": "6af4a6e728e2cd1b31f4d69b",
-      "posted_at": "2026-11-11T17:33:27.525759+00:00"
     }
   ]
 }
