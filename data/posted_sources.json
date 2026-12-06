@@ -1,6 +1,30 @@
 {
   "posted": [
     {
+      "source_url": "procedural://texting/1190",
+      "title": "Would you judge someone for choosing to send dry replies when the message is casual?",
+      "buffer_post_id": "6b1558b2b4760ec00e7c3f70",
+      "posted_at": "2026-12-06T12:44:34.893270+00:00"
+    },
+    {
+      "source_url": "procedural://texting/1189",
+      "title": "Is it normal to send dry replies when the message is casual?",
+      "buffer_post_id": "6b1558a71c202fc1dc88743c",
+      "posted_at": "2026-12-06T12:44:23.119064+00:00"
+    },
+    {
+      "source_url": "curated://texting/is-replying-with-just-okay-rude",
+      "title": "Is replying with just okay rude?",
+      "buffer_post_id": "6b15589b6f7991d6c54739ce",
+      "posted_at": "2026-12-06T12:44:11.417652+00:00"
+    },
+    {
+      "source_url": "curated://texting/should-read-receipts-be-turned-off-by-default",
+      "title": "Should read receipts be turned off by default?",
+      "buffer_post_id": "6b15588d6f7991d6c54735f6",
+      "posted_at": "2026-12-06T12:43:57.403615+00:00"
+    },
+    {
       "source_url": "fallback://free-food-or-rent",
       "title": "Would you rather have free food forever or free rent forever?",
       "buffer_post_id": "6b14cdda1c202fc1dc48dc09",
@@ -1175,30 +1199,6 @@
       "title": "Would you rather always be overdressed or always be underdressed?",
       "buffer_post_id": "6af4a6e728e2cd1b31f4d69b",
       "posted_at": "2026-11-11T17:33:27.525759+00:00"
-    },
-    {
-      "source_url": "curated://would_you_rather/would-you-rather-be-liked-by-everyone-or-respected-by-everyone",
-      "title": "Would you rather be liked by everyone or respected by everyone?",
-      "buffer_post_id": "6af4a6d8bb8fd1acf44f8e50",
-      "posted_at": "2026-11-11T17:33:12.800606+00:00"
-    },
-    {
-      "source_url": "curated://would_you_rather/would-you-rather-never-do-laundry-or-never-wash-dishes",
-      "title": "Would you rather never do laundry or never wash dishes?",
-      "buffer_post_id": "6af4a6caafe96d2e4a0f4cc3",
-      "posted_at": "2026-11-11T17:32:58.275035+00:00"
-    },
-    {
-      "source_url": "fallback://everyday-lose-respect",
-      "title": "What everyday behavior makes you lose respect for someone?",
-      "buffer_post_id": "6af428f760e4cf0fafb3ab9c",
-      "posted_at": "2026-11-11T08:36:07.846453+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-small-lie-tells-you-a-lot-about-someone",
-      "title": "What small lie tells you a lot about someone?",
-      "buffer_post_id": "6af428eadad19848c69857e9",
-      "posted_at": "2026-11-11T08:35:54.601688+00:00"
     }
   ]
 }
