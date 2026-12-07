@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/should-roommates-ask-before-changing-the-thermostat",
+      "title": "Should roommates ask before changing the thermostat?",
+      "buffer_post_id": "6b16205fe32eb2caf2096839",
+      "posted_at": "2026-12-07T02:56:31.270957+00:00"
+    },
+    {
       "source_url": "curated://work/is-it-fair-to-say-no-to-last-minute-work",
       "title": "Is it fair to say no to last minute work?",
       "buffer_post_id": "6b15d4db5a62e4e01af132a0",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to expect friends to remember details when everyone is busy?",
       "buffer_post_id": "6af5448a3d8c751bfd15dd8d",
       "posted_at": "2026-11-12T04:46:02.428549+00:00"
-    },
-    {
-      "source_url": "curated://friendship/is-it-weird-when-friends-keep-score-of-favors",
-      "title": "Is it weird when friends keep score of favors?",
-      "buffer_post_id": "6af54477bc9f3773a1bfb0c0",
-      "posted_at": "2026-11-12T04:45:43.546500+00:00"
     }
   ]
 }
