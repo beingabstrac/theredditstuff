@@ -1,6 +1,30 @@
 {
   "posted": [
     {
+      "source_url": "curated://family/is-it-rude-to-leave-a-family-gathering-early",
+      "title": "Is it rude to leave a family gathering early?",
+      "buffer_post_id": "6b16c20b1b492be2c0b8ee7c",
+      "posted_at": "2026-12-07T14:26:19.631844+00:00"
+    },
+    {
+      "source_url": "curated://family/is-it-fair-to-set-boundaries-with-relatives-who-mean-well",
+      "title": "Is it fair to set boundaries with relatives who mean well?",
+      "buffer_post_id": "6b16c1f4aa2934106ff3feef",
+      "posted_at": "2026-12-07T14:25:57.053773+00:00"
+    },
+    {
+      "source_url": "curated://family/should-family-get-free-help-just-because-they-are-family",
+      "title": "Should family get free help just because they are family?",
+      "buffer_post_id": "6b16c1e3784f31f9487f3199",
+      "posted_at": "2026-12-07T14:25:39.481546+00:00"
+    },
+    {
+      "source_url": "curated://family/is-it-wrong-to-skip-family-events-because-you-need-rest",
+      "title": "Is it wrong to skip family events because you need rest?",
+      "buffer_post_id": "6b16c1ceaa2934106ff3ec71",
+      "posted_at": "2026-12-07T14:25:18.183891+00:00"
+    },
+    {
       "source_url": "curated://roommates/should-roommates-ask-before-changing-the-thermostat",
       "title": "Should roommates ask before changing the thermostat?",
       "buffer_post_id": "6b16205fe32eb2caf2096839",
@@ -1175,30 +1199,6 @@
       "title": "Should friends pay you back immediately or is later fine?",
       "buffer_post_id": "6af6367482f6df61dbe7ef54",
       "posted_at": "2026-11-12T21:58:12.758585+00:00"
-    },
-    {
-      "source_url": "fallback://restaurant-hard-to-be-around",
-      "title": "What restaurant behavior tells you someone is hard to be around?",
-      "buffer_post_id": "6af5c94a9984f61a541720ec",
-      "posted_at": "2026-11-12T14:12:26.364144+00:00"
-    },
-    {
-      "source_url": "curated://restaurant/is-it-weird-to-order-the-cheapest-thing-on-the-menu",
-      "title": "Is it weird to order the cheapest thing on the menu?",
-      "buffer_post_id": "6af5c92453c46c7311ddb2f4",
-      "posted_at": "2026-11-12T14:11:48.124435+00:00"
-    },
-    {
-      "source_url": "curated://restaurant/is-it-rude-to-stay-at-a-table-long-after-eating",
-      "title": "Is it rude to stay at a table long after eating?",
-      "buffer_post_id": "6af5c90ae7d7941c3fa5639d",
-      "posted_at": "2026-11-12T14:11:22.246073+00:00"
-    },
-    {
-      "source_url": "procedural://friendship/958",
-      "title": "Is it weird to expect friends to remember details when everyone is busy?",
-      "buffer_post_id": "6af5448a3d8c751bfd15dd8d",
-      "posted_at": "2026-11-12T04:46:02.428549+00:00"
     }
   ]
 }
