@@ -1,6 +1,36 @@
 {
   "posted": [
     {
+      "source_url": "curated://dating/is-it-fair-to-need-alone-time-in-a-relationship",
+      "title": "Is it fair to need alone time in a relationship?",
+      "buffer_post_id": "6b178b11fefd84487b421513",
+      "posted_at": "2026-12-08T04:44:01.818352+00:00"
+    },
+    {
+      "source_url": "fallback://dating-texting-red-flag",
+      "title": "What texting habit is a dating red flag?",
+      "buffer_post_id": "6b178b05b0e92e6cb1c305c3",
+      "posted_at": "2026-12-08T04:43:49.997629+00:00"
+    },
+    {
+      "source_url": "curated://dating/should-couples-share-locations-with-each-other",
+      "title": "Should couples share locations with each other?",
+      "buffer_post_id": "6b178af28f7a00e624f52152",
+      "posted_at": "2026-12-08T04:43:30.133924+00:00"
+    },
+    {
+      "source_url": "curated://dating/would-you-be-bothered-if-your-partner-liked-an-ex-post",
+      "title": "Would you be bothered if your partner liked an ex post?",
+      "buffer_post_id": "6b178ae68f7a00e624f51fb5",
+      "posted_at": "2026-12-08T04:43:18.909791+00:00"
+    },
+    {
+      "source_url": "curated://dating/is-it-weird-to-ask-about-money-early-in-dating",
+      "title": "Is it weird to ask about money early in dating?",
+      "buffer_post_id": "6b178ad92b7208a761485359",
+      "posted_at": "2026-12-08T04:43:06.046044+00:00"
+    },
+    {
       "source_url": "curated://family/is-it-rude-to-leave-a-family-gathering-early",
       "title": "Is it rude to leave a family gathering early?",
       "buffer_post_id": "6b16c20b1b492be2c0b8ee7c",
@@ -1169,36 +1199,6 @@
       "title": "Is it rude to arrive early to someone house?",
       "buffer_post_id": "6af6c427da25c4db3ea3b003",
       "posted_at": "2026-11-13T08:02:47.280147+00:00"
-    },
-    {
-      "source_url": "curated://family/is-it-normal-to-hide-small-purchases-from-family-judgment",
-      "title": "Is it normal to hide small purchases from family judgment?",
-      "buffer_post_id": "6af68becda25c4db3e9358c0",
-      "posted_at": "2026-11-13T04:02:52.154421+00:00"
-    },
-    {
-      "source_url": "curated://roommates/is-it-normal-to-avoid-your-roommate-in-your-own-home",
-      "title": "Is it normal to avoid your roommate in your own home?",
-      "buffer_post_id": "6af66fd7ba218f326370eb31",
-      "posted_at": "2026-11-13T02:03:03.720797+00:00"
-    },
-    {
-      "source_url": "curated://money/should-the-person-who-picked-the-expensive-place-pay-more",
-      "title": "Should the person who picked the expensive place pay more?",
-      "buffer_post_id": "6af636a7889f9c338f5fdba4",
-      "posted_at": "2026-11-12T21:59:04.192748+00:00"
-    },
-    {
-      "source_url": "curated://money/is-it-awkward-to-say-a-restaurant-is-too-expensive",
-      "title": "Is it awkward to say a restaurant is too expensive?",
-      "buffer_post_id": "6af6369082f6df61dbe7f675",
-      "posted_at": "2026-11-12T21:58:40.780175+00:00"
-    },
-    {
-      "source_url": "curated://money/should-friends-pay-you-back-immediately-or-is-later-fine",
-      "title": "Should friends pay you back immediately or is later fine?",
-      "buffer_post_id": "6af6367482f6df61dbe7ef54",
-      "posted_at": "2026-11-12T21:58:12.758585+00:00"
     }
   ]
 }
