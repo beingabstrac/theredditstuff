@@ -1,6 +1,30 @@
 {
   "posted": [
     {
+      "source_url": "procedural://etiquette/1195",
+      "title": "Is it normal to ask people to remove shoes at someone house?",
+      "buffer_post_id": "6b183d3335476d35ec96d1b1",
+      "posted_at": "2026-12-08T17:24:03.432338+00:00"
+    },
+    {
+      "source_url": "procedural://etiquette/1194",
+      "title": "Is it rude to ask people to remove shoes at someone house?",
+      "buffer_post_id": "6b183d26db024893293be42a",
+      "posted_at": "2026-12-08T17:23:51.027093+00:00"
+    },
+    {
+      "source_url": "curated://etiquette/is-it-rude-to-arrive-early-to-someone-house",
+      "title": "Is it rude to arrive early to someone house?",
+      "buffer_post_id": "6b183d1afee24bcc84e17f63",
+      "posted_at": "2026-12-08T17:23:39.046384+00:00"
+    },
+    {
+      "source_url": "curated://etiquette/should-you-tell-someone-they-have-food-in-their-teeth",
+      "title": "Should you tell someone they have food in their teeth?",
+      "buffer_post_id": "6b183d0bfee24bcc84e176ad",
+      "posted_at": "2026-12-08T17:23:23.546702+00:00"
+    },
+    {
       "source_url": "curated://dating/is-it-fair-to-need-alone-time-in-a-relationship",
       "title": "Is it fair to need alone time in a relationship?",
       "buffer_post_id": "6b178b11fefd84487b421513",
@@ -1175,30 +1199,6 @@
       "title": "Should couples split everything fifty fifty if incomes are different?",
       "buffer_post_id": "6af76cf54b28296eb110d738",
       "posted_at": "2026-11-13T20:03:01.612714+00:00"
-    },
-    {
-      "source_url": "procedural://friendship/970",
-      "title": "Is it weird to ask before venting if they never ask about you?",
-      "buffer_post_id": "6af734a338a1decc74947699",
-      "posted_at": "2026-11-13T16:02:43.417819+00:00"
-    },
-    {
-      "source_url": "curated://shopping/should-people-bag-their-own-groceries-when-the-line-is-long",
-      "title": "Should people bag their own groceries when the line is long?",
-      "buffer_post_id": "6af718791cbca7cd9c3d71ba",
-      "posted_at": "2026-11-13T14:02:33.946438+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-harmless-habit-makes-someone-hard-to-trust",
-      "title": "What harmless habit makes someone hard to trust?",
-      "buffer_post_id": "6af6e029bcd7cfc9abb48f75",
-      "posted_at": "2026-11-13T10:02:17.600161+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/is-it-rude-to-arrive-early-to-someone-house",
-      "title": "Is it rude to arrive early to someone house?",
-      "buffer_post_id": "6af6c427da25c4db3ea3b003",
-      "posted_at": "2026-11-13T08:02:47.280147+00:00"
     }
   ]
 }
