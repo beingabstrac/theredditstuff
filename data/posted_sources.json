@@ -1,6 +1,36 @@
 {
   "posted": [
     {
+      "source_url": "curated://would_you_rather/would-you-rather-have-unlimited-free-coffee-or-unlimited-free-rides",
+      "title": "Would you rather have unlimited free coffee or unlimited free rides?",
+      "buffer_post_id": "6b199044a4524766a8d7cce3",
+      "posted_at": "2026-12-09T17:30:44.959668+00:00"
+    },
+    {
+      "source_url": "curated://would_you_rather/would-you-rather-know-what-people-think-of-you-or-never-care",
+      "title": "Would you rather know what people think of you or never care?",
+      "buffer_post_id": "6b19903415ce19455e6ade1a",
+      "posted_at": "2026-12-09T17:30:29.208692+00:00"
+    },
+    {
+      "source_url": "curated://would_you_rather/would-you-rather-get-honest-advice-or-comforting-support",
+      "title": "Would you rather get honest advice or comforting support?",
+      "buffer_post_id": "6b19901915ce19455e6abca8",
+      "posted_at": "2026-12-09T17:30:02.560614+00:00"
+    },
+    {
+      "source_url": "curated://would_you_rather/would-you-rather-always-get-the-last-word-or-never-need-it",
+      "title": "Would you rather always get the last word or never need it?",
+      "buffer_post_id": "6b198ff715ce19455e6ab374",
+      "posted_at": "2026-12-09T17:29:27.503045+00:00"
+    },
+    {
+      "source_url": "curated://would_you_rather/would-you-rather-never-do-laundry-or-never-wash-dishes",
+      "title": "Would you rather never do laundry or never wash dishes?",
+      "buffer_post_id": "6b198fe815ce19455e6ab1f0",
+      "posted_at": "2026-12-09T17:29:12.187121+00:00"
+    },
+    {
       "source_url": "curated://red_flags/what-harmless-habit-makes-someone-hard-to-trust",
       "title": "What harmless habit makes someone hard to trust?",
       "buffer_post_id": "6b18c469e1411cd0876cd6e5",
@@ -1169,36 +1199,6 @@
       "title": "Is it rude to use coupons on a date?",
       "buffer_post_id": "6af8be69e5a113497aa5f868",
       "posted_at": "2026-11-14T20:02:50.148306+00:00"
-    },
-    {
-      "source_url": "fallback://friendship-one-sided",
-      "title": "What makes a friendship start feeling one-sided?",
-      "buffer_post_id": "6af8860a918fe79d2e8be808",
-      "posted_at": "2026-11-14T16:02:18.707454+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/981",
-      "title": "Should people be able to argue over a return during checkout?",
-      "buffer_post_id": "6af86a04e86a5789a6aee574",
-      "posted_at": "2026-11-14T14:02:44.820826+00:00"
-    },
-    {
-      "source_url": "fallback://small-workplace-habit-annoyed",
-      "title": "What small workplace habit makes everyone secretly annoyed?",
-      "buffer_post_id": "6af831b64b28296eb14c35cd",
-      "posted_at": "2026-11-14T10:02:30.494697+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/should-people-take-their-shoes-off-in-every-home",
-      "title": "Should people take their shoes off in every home?",
-      "buffer_post_id": "6af8159378196a0a974c71b7",
-      "posted_at": "2026-11-14T08:02:27.366335+00:00"
-    },
-    {
-      "source_url": "curated://family/would-you-refuse-to-host-relatives-who-overstay",
-      "title": "Would you refuse to host relatives who overstay?",
-      "buffer_post_id": "6af7dd8878196a0a973c2c88",
-      "posted_at": "2026-11-14T04:03:20.217652+00:00"
     }
   ]
 }
