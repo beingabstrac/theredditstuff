@@ -1,6 +1,36 @@
 {
   "posted": [
     {
+      "source_url": "procedural://shopping/1198",
+      "title": "Is it weird to take a call in line in a busy store?",
+      "buffer_post_id": "6b1a5169263843d08b48a4eb",
+      "posted_at": "2026-12-10T07:14:49.539352+00:00"
+    },
+    {
+      "source_url": "procedural://shopping/1197",
+      "title": "Should people be able to take a call in line in a busy store?",
+      "buffer_post_id": "6b1a515adaef79825d847849",
+      "posted_at": "2026-12-10T07:14:34.268060+00:00"
+    },
+    {
+      "source_url": "curated://shopping/is-it-normal-to-compare-prices-in-front-of-friends",
+      "title": "Is it normal to compare prices in front of friends?",
+      "buffer_post_id": "6b1a514aeaf8fcd7acae72ba",
+      "posted_at": "2026-12-10T07:14:18.800816+00:00"
+    },
+    {
+      "source_url": "curated://shopping/should-people-bag-their-own-groceries-when-the-line-is-long",
+      "title": "Should people bag their own groceries when the line is long?",
+      "buffer_post_id": "6b1a5133563a660e27a3cc2a",
+      "posted_at": "2026-12-10T07:13:56.104083+00:00"
+    },
+    {
+      "source_url": "curated://shopping/is-it-rude-to-browse-a-small-shop-and-buy-nothing",
+      "title": "Is it rude to browse a small shop and buy nothing?",
+      "buffer_post_id": "6b1a5123daef79825d84731e",
+      "posted_at": "2026-12-10T07:13:39.210547+00:00"
+    },
+    {
       "source_url": "curated://would_you_rather/would-you-rather-have-unlimited-free-coffee-or-unlimited-free-rides",
       "title": "Would you rather have unlimited free coffee or unlimited free rides?",
       "buffer_post_id": "6b199044a4524766a8d7cce3",
@@ -1169,36 +1199,6 @@
       "title": "What small thing makes you silently judge a person?",
       "buffer_post_id": "6af98325918fe79d2ed611e6",
       "posted_at": "2026-11-15T10:02:13.934257+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/is-it-normal-to-take-leftovers-from-a-party",
-      "title": "Is it normal to take leftovers from a party?",
-      "buffer_post_id": "6af9672e76c23bf1c76792de",
-      "posted_at": "2026-11-15T08:02:54.641652+00:00"
-    },
-    {
-      "source_url": "procedural://family/988",
-      "title": "Is it weird to refuse a family favor after repeated comments?",
-      "buffer_post_id": "6af92ee9b9a106584c876461",
-      "posted_at": "2026-11-15T04:02:49.443220+00:00"
-    },
-    {
-      "source_url": "fallback://roommate-habit-move-out",
-      "title": "What roommate habit would make you move out immediately?",
-      "buffer_post_id": "6af9132676c23bf1c751f72d",
-      "posted_at": "2026-11-15T02:04:23.133723+00:00"
-    },
-    {
-      "source_url": "curated://texting/is-it-rude-to-end-a-text-conversation-by-reacting-instead-of-replying",
-      "title": "Is it rude to end a text conversation by reacting instead of replying?",
-      "buffer_post_id": "6af8da76b9a106584c7093eb",
-      "posted_at": "2026-11-14T22:02:30.585159+00:00"
-    },
-    {
-      "source_url": "curated://money/is-it-rude-to-use-coupons-on-a-date",
-      "title": "Is it rude to use coupons on a date?",
-      "buffer_post_id": "6af8be69e5a113497aa5f868",
-      "posted_at": "2026-11-14T20:02:50.148306+00:00"
     }
   ]
 }
