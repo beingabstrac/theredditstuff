@@ -1,6 +1,42 @@
 {
   "posted": [
     {
+      "source_url": "procedural://friendship/1200",
+      "title": "Is it rude to stop texting first after months of imbalance?",
+      "buffer_post_id": "6b1b48f59b8eb9c2dd061232",
+      "posted_at": "2026-12-11T00:51:01.943794+00:00"
+    },
+    {
+      "source_url": "procedural://friendship/1199",
+      "title": "Would you say something if someone wanted to expect friends to remember details in a close friendship?",
+      "buffer_post_id": "6b1b48e7898034b452281186",
+      "posted_at": "2026-12-11T00:50:47.237797+00:00"
+    },
+    {
+      "source_url": "curated://friendship/would-you-tell-a-friend-they-are-draining-to-be-around",
+      "title": "Would you tell a friend they are draining to be around?",
+      "buffer_post_id": "6b1b48da898034b452280fee",
+      "posted_at": "2026-12-11T00:50:34.646683+00:00"
+    },
+    {
+      "source_url": "procedural://friendship/1198",
+      "title": "Is it weird to expect friends to remember details in a close friendship?",
+      "buffer_post_id": "6b1b48cd8c76380bdd9fb369",
+      "posted_at": "2026-12-11T00:50:21.929934+00:00"
+    },
+    {
+      "source_url": "curated://friendship/is-it-weird-when-friends-keep-score-of-favors",
+      "title": "Is it weird when friends keep score of favors?",
+      "buffer_post_id": "6b1b48c10b61813c3cb1ec71",
+      "posted_at": "2026-12-11T00:50:09.491787+00:00"
+    },
+    {
+      "source_url": "fallback://friendship-one-sided",
+      "title": "What makes a friendship start feeling one-sided?",
+      "buffer_post_id": "6b1b48b19b8eb9c2dd06039b",
+      "posted_at": "2026-12-11T00:49:53.378923+00:00"
+    },
+    {
       "source_url": "procedural://shopping/1198",
       "title": "Is it weird to take a call in line in a busy store?",
       "buffer_post_id": "6b1a5169263843d08b48a4eb",
@@ -1163,42 +1199,6 @@
       "title": "Would you correct family when they embarrass you in public?",
       "buffer_post_id": "6afa8078ff465c57dacfac43",
       "posted_at": "2026-11-16T04:03:04.744263+00:00"
-    },
-    {
-      "source_url": "curated://roommates/would-you-confront-a-roommate-about-smell",
-      "title": "Would you confront a roommate about smell?",
-      "buffer_post_id": "6afa648206e1675856bd6766",
-      "posted_at": "2026-11-16T02:03:46.550396+00:00"
-    },
-    {
-      "source_url": "fallback://left-on-read-vs-late",
-      "title": "Is leaving someone on read worse than replying late?",
-      "buffer_post_id": "6afa2bf960a910801c4e565e",
-      "posted_at": "2026-11-15T22:02:33.129692+00:00"
-    },
-    {
-      "source_url": "fallback://split-bill-evenly",
-      "title": "Would you split the bill evenly if one friend ordered way more?",
-      "buffer_post_id": "6afa0ffc4f0276ab945d8ce2",
-      "posted_at": "2026-11-15T20:03:08.213312+00:00"
-    },
-    {
-      "source_url": "curated://friendship/would-you-tell-a-friend-they-are-draining-to-be-around",
-      "title": "Would you tell a friend they are draining to be around?",
-      "buffer_post_id": "6af9d77f16191f4f5d2d9113",
-      "posted_at": "2026-11-15T16:02:07.665160+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/993",
-      "title": "Should people be able to leave a cart behind during checkout?",
-      "buffer_post_id": "6af9bb71e5a113497aef9fae",
-      "posted_at": "2026-11-15T14:02:26.071311+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-small-thing-makes-you-silently-judge-a-person",
-      "title": "What small thing makes you silently judge a person?",
-      "buffer_post_id": "6af98325918fe79d2ed611e6",
-      "posted_at": "2026-11-15T10:02:13.934257+00:00"
     }
   ]
 }
