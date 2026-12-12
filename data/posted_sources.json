@@ -1,6 +1,36 @@
 {
   "posted": [
     {
+      "source_url": "fallback://refuse-lending-family-money",
+      "title": "Is it wrong to refuse lending money to family?",
+      "buffer_post_id": "6b1d0d606424bceeb208d3f4",
+      "posted_at": "2026-12-12T09:01:20.950631+00:00"
+    },
+    {
+      "source_url": "fallback://ask-borrowed-money-back",
+      "title": "Is it rude to ask for borrowed money back?",
+      "buffer_post_id": "6b1d0d48eb81417f37fbd507",
+      "posted_at": "2026-12-12T09:00:56.916357+00:00"
+    },
+    {
+      "source_url": "curated://money/should-the-person-who-picked-the-expensive-place-pay-more",
+      "title": "Should the person who picked the expensive place pay more?",
+      "buffer_post_id": "6b1d0d39bc9ba00e32579cb4",
+      "posted_at": "2026-12-12T09:00:41.812749+00:00"
+    },
+    {
+      "source_url": "fallback://split-bill-evenly",
+      "title": "Would you split the bill evenly if one friend ordered way more?",
+      "buffer_post_id": "6b1d0d27eb81417f37fbaf12",
+      "posted_at": "2026-12-12T09:00:24.352197+00:00"
+    },
+    {
+      "source_url": "curated://money/should-friends-pay-you-back-immediately-or-is-later-fine",
+      "title": "Should friends pay you back immediately or is later fine?",
+      "buffer_post_id": "6b1d0cfbf30f22d706b6df02",
+      "posted_at": "2026-12-12T08:59:39.468004+00:00"
+    },
+    {
       "source_url": "curated://restaurant/would-you-judge-someone-for-being-picky-at-restaurants",
       "title": "Would you judge someone for being picky at restaurants?",
       "buffer_post_id": "6b1c30b68f298016c652810a",
@@ -1169,36 +1199,6 @@
       "title": "What harmless habit makes you instantly judge someone?",
       "buffer_post_id": "6afc26381d0f4cca06143366",
       "posted_at": "2026-11-17T10:02:32.405323+00:00"
-    },
-    {
-      "source_url": "fallback://invite-yourself-plans",
-      "title": "Is it weird to invite yourself to plans you heard about?",
-      "buffer_post_id": "6afc0a31fc96379b07d98f9d",
-      "posted_at": "2026-11-17T08:02:57.393253+00:00"
-    },
-    {
-      "source_url": "procedural://family/1012",
-      "title": "Is it weird to set boundaries without feeling guilty?",
-      "buffer_post_id": "6afbd1e2f83aaca8f3a97910",
-      "posted_at": "2026-11-17T04:02:42.755785+00:00"
-    },
-    {
-      "source_url": "curated://roommates/is-it-rude-for-roommates-to-use-your-food-without-asking",
-      "title": "Is it rude for roommates to use your food without asking?",
-      "buffer_post_id": "6afbb61af83aaca8f3a13e5a",
-      "posted_at": "2026-11-17T02:04:10.622572+00:00"
-    },
-    {
-      "source_url": "fallback://phone-on-table-dinner",
-      "title": "Is it rude to put your phone on the table during dinner?",
-      "buffer_post_id": "6afb7d57a72a48ff3c6ac7c7",
-      "posted_at": "2026-11-16T22:01:59.427854+00:00"
-    },
-    {
-      "source_url": "procedural://money/1008",
-      "title": "Is it rude to ask the price during a birthday plan?",
-      "buffer_post_id": "6afb61883509d4c5b87eb974",
-      "posted_at": "2026-11-16T20:03:20.908964+00:00"
     }
   ]
 }
