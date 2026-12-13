@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://money/is-lending-small-amounts-of-money-to-friends-worth-the-risk",
+      "title": "Is lending small amounts of money to friends worth the risk?",
+      "buffer_post_id": "6b1f15fa409ff9579896ba1c",
+      "posted_at": "2026-12-13T22:02:34.515871+00:00"
+    },
+    {
       "source_url": "curated://restaurant/is-it-rude-to-stay-at-a-table-long-after-eating",
       "title": "Is it rude to stay at a table long after eating?",
       "buffer_post_id": "6b1ef9d0409ff957988e388a",
@@ -1193,12 +1199,6 @@
       "title": "What house guest behavior is an instant red flag?",
       "buffer_post_id": "6afe58f0749099bdc7016156",
       "posted_at": "2026-11-19T02:03:28.829467+00:00"
-    },
-    {
-      "source_url": "curated://texting/does-dry-texting-always-mean-someone-is-not-interested",
-      "title": "Does dry texting always mean someone is not interested?",
-      "buffer_post_id": "6afe2062e323f2e92a7eb93f",
-      "posted_at": "2026-11-18T22:02:10.294281+00:00"
     }
   ]
 }
