@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://shopping/is-blocking-an-aisle-with-a-cart-a-major-offense",
+      "title": "Is blocking an aisle with a cart a major offense?",
+      "buffer_post_id": "6b1ec190bee0e9daaeee1d1b",
+      "posted_at": "2026-12-13T16:02:24.483971+00:00"
+    },
+    {
       "source_url": "curated://would_you_rather/would-you-rather-always-be-overdressed-or-always-be-underdressed",
       "title": "Would you rather always be overdressed or always be underdressed?",
       "buffer_post_id": "6b1ea5844e5641fbccc7f21f",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to refuse to lend money during a birthday plan?",
       "buffer_post_id": "6afe047261c30f01f6cda913",
       "posted_at": "2026-11-18T20:02:58.469885+00:00"
-    },
-    {
-      "source_url": "procedural://friendship/1030",
-      "title": "Is it weird to keep score of favors after they cancel often?",
-      "buffer_post_id": "6afdcc1fff73344f88f920bb",
-      "posted_at": "2026-11-18T16:02:39.392903+00:00"
     }
   ]
 }
