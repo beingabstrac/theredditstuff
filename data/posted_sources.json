@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/would-you-confront-a-roommate-about-smell",
+      "title": "Would you confront a roommate about smell?",
+      "buffer_post_id": "6b1e18e14e5641fbcc9d07ed",
+      "posted_at": "2026-12-13T04:02:42.084006+00:00"
+    },
+    {
       "source_url": "curated://texting/is-sending-voice-notes-instead-of-texting-annoying",
       "title": "Is sending voice notes instead of texting annoying?",
       "buffer_post_id": "6b1df7ce4e5641fbcc94e20c",
@@ -1193,12 +1199,6 @@
       "title": "Is cancelling plans because you are tired a valid reason?",
       "buffer_post_id": "6afd5baa0f01b387a168c335",
       "posted_at": "2026-11-18T08:02:50.174753+00:00"
-    },
-    {
-      "source_url": "procedural://family/1024",
-      "title": "Is it weird to not answer calls immediately without feeling guilty?",
-      "buffer_post_id": "6afd236c9f3765f6ab2dbe06",
-      "posted_at": "2026-11-18T04:02:52.904688+00:00"
     }
   ]
 }
