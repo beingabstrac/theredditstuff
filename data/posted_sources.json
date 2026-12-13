@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://restaurant/is-it-rude-to-stay-at-a-table-long-after-eating",
+      "title": "Is it rude to stay at a table long after eating?",
+      "buffer_post_id": "6b1ef9d0409ff957988e388a",
+      "posted_at": "2026-12-13T20:02:25.174741+00:00"
+    },
+    {
       "source_url": "curated://shopping/is-blocking-an-aisle-with-a-cart-a-major-offense",
       "title": "Is blocking an aisle with a cart a major offense?",
       "buffer_post_id": "6b1ec190bee0e9daaeee1d1b",
@@ -1193,12 +1199,6 @@
       "title": "Does dry texting always mean someone is not interested?",
       "buffer_post_id": "6afe2062e323f2e92a7eb93f",
       "posted_at": "2026-11-18T22:02:10.294281+00:00"
-    },
-    {
-      "source_url": "procedural://money/1032",
-      "title": "Is it rude to refuse to lend money during a birthday plan?",
-      "buffer_post_id": "6afe047261c30f01f6cda913",
-      "posted_at": "2026-11-18T20:02:58.469885+00:00"
     }
   ]
 }
