@@ -1,6 +1,42 @@
 {
   "posted": [
     {
+      "source_url": "curated://texting/is-sending-voice-notes-instead-of-texting-annoying",
+      "title": "Is sending voice notes instead of texting annoying?",
+      "buffer_post_id": "6b1df7ce4e5641fbcc94e20c",
+      "posted_at": "2026-12-13T01:41:34.372767+00:00"
+    },
+    {
+      "source_url": "procedural://texting/1201",
+      "title": "Is it normal to reply late while still posting online?",
+      "buffer_post_id": "6b1df7ba74fb133409260d34",
+      "posted_at": "2026-12-13T01:41:14.358566+00:00"
+    },
+    {
+      "source_url": "fallback://left-on-read-vs-late",
+      "title": "Is leaving someone on read worse than replying late?",
+      "buffer_post_id": "6b1df7ac2efac0defced06bc",
+      "posted_at": "2026-12-13T01:41:01.070250+00:00"
+    },
+    {
+      "source_url": "curated://texting/is-it-rude-to-end-a-text-conversation-by-reacting-instead-of-replying",
+      "title": "Is it rude to end a text conversation by reacting instead of replying?",
+      "buffer_post_id": "6b1df79374fb1334092603a3",
+      "posted_at": "2026-12-13T01:40:35.388860+00:00"
+    },
+    {
+      "source_url": "curated://texting/would-you-be-upset-if-someone-watched-your-story-but-ignored-your-text",
+      "title": "Would you be upset if someone watched your story but ignored your text?",
+      "buffer_post_id": "6b1df77d2efac0defced01d3",
+      "posted_at": "2026-12-13T01:40:13.233780+00:00"
+    },
+    {
+      "source_url": "fallback://phone-on-table-dinner",
+      "title": "Is it rude to put your phone on the table during dinner?",
+      "buffer_post_id": "6b1df7684e5641fbcc94ce21",
+      "posted_at": "2026-12-13T01:39:53.177387+00:00"
+    },
+    {
       "source_url": "fallback://refuse-lending-family-money",
       "title": "Is it wrong to refuse lending money to family?",
       "buffer_post_id": "6b1d0d606424bceeb208d3f4",
@@ -1163,42 +1199,6 @@
       "title": "Is it weird to not answer calls immediately without feeling guilty?",
       "buffer_post_id": "6afd236c9f3765f6ab2dbe06",
       "posted_at": "2026-11-18T04:02:52.904688+00:00"
-    },
-    {
-      "source_url": "curated://roommates/is-it-fair-to-split-utilities-evenly-if-one-person-is-always-home",
-      "title": "Is it fair to split utilities evenly if one person is always home?",
-      "buffer_post_id": "6afd0791bb12698d158d9e97",
-      "posted_at": "2026-11-18T02:04:02.248781+00:00"
-    },
-    {
-      "source_url": "curated://texting/is-sending-voice-notes-instead-of-texting-annoying",
-      "title": "Is sending voice notes instead of texting annoying?",
-      "buffer_post_id": "6afccefc8e2194ed03284b26",
-      "posted_at": "2026-11-17T22:02:36.943837+00:00"
-    },
-    {
-      "source_url": "fallback://everyday-expensive",
-      "title": "What everyday thing became expensive for no good reason?",
-      "buffer_post_id": "6afcb2e757c8fecbcd192a38",
-      "posted_at": "2026-11-17T20:02:47.546229+00:00"
-    },
-    {
-      "source_url": "curated://friendship/would-you-stay-friends-with-someone-who-never-celebrates-you",
-      "title": "Would you stay friends with someone who never celebrates you?",
-      "buffer_post_id": "6afc7a9e0ec7d2b0822d109d",
-      "posted_at": "2026-11-17T16:02:38.398943+00:00"
-    },
-    {
-      "source_url": "curated://shopping/is-blocking-an-aisle-with-a-cart-a-major-offense",
-      "title": "Is blocking an aisle with a cart a major offense?",
-      "buffer_post_id": "6afc5e835d2c5e5b756e295e",
-      "posted_at": "2026-11-17T14:02:43.638970+00:00"
-    },
-    {
-      "source_url": "fallback://harmless-habit-judge",
-      "title": "What harmless habit makes you instantly judge someone?",
-      "buffer_post_id": "6afc26381d0f4cca06143366",
-      "posted_at": "2026-11-17T10:02:32.405323+00:00"
     }
   ]
 }
