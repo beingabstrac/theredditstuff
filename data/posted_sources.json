@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://dating/should-you-text-right-after-a-good-date",
+      "title": "Should you text right after a good date?",
+      "buffer_post_id": "6b1e5155cc218f1d9790bfa0",
+      "posted_at": "2026-12-13T08:03:33.669871+00:00"
+    },
+    {
       "source_url": "curated://roommates/would-you-confront-a-roommate-about-smell",
       "title": "Would you confront a roommate about smell?",
       "buffer_post_id": "6b1e18e14e5641fbcc9d07ed",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to pull back after one weird moment when everyone else ignores it?",
       "buffer_post_id": "6afd77bca0f5d4cfabcf5342",
       "posted_at": "2026-11-18T10:02:37.034478+00:00"
-    },
-    {
-      "source_url": "fallback://cancel-plans-tired",
-      "title": "Is cancelling plans because you are tired a valid reason?",
-      "buffer_post_id": "6afd5baa0f01b387a168c335",
-      "posted_at": "2026-11-18T08:02:50.174753+00:00"
     }
   ]
 }
