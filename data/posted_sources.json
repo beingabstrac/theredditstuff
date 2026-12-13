@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://cancel-plans-tired",
+      "title": "Is cancelling plans because you are tired a valid reason?",
+      "buffer_post_id": "6b1e6d244e5641fbccb47129",
+      "posted_at": "2026-12-13T10:02:12.859652+00:00"
+    },
+    {
       "source_url": "curated://dating/should-you-text-right-after-a-good-date",
       "title": "Should you text right after a good date?",
       "buffer_post_id": "6b1e5155cc218f1d9790bfa0",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to argue over a return without noticing others?",
       "buffer_post_id": "6afdb3bc6c30c3c86289f2dc",
       "posted_at": "2026-11-18T14:18:36.388025+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/1027",
-      "title": "Is it normal to pull back after one weird moment when everyone else ignores it?",
-      "buffer_post_id": "6afd77bca0f5d4cfabcf5342",
-      "posted_at": "2026-11-18T10:02:37.034478+00:00"
     }
   ]
 }
