@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://work/should-meetings-have-to-prove-they-are-necessary",
+      "title": "Should meetings have to prove they are necessary?",
+      "buffer_post_id": "6b1f4ea85764005428b3411f",
+      "posted_at": "2026-12-14T02:04:24.224404+00:00"
+    },
+    {
       "source_url": "curated://money/is-lending-small-amounts-of-money-to-friends-worth-the-risk",
       "title": "Is lending small amounts of money to friends worth the risk?",
       "buffer_post_id": "6b1f15fa409ff9579896ba1c",
@@ -1193,12 +1199,6 @@
       "title": "Is it wrong to not lend family your car?",
       "buffer_post_id": "6afe74e6749099bdc70b4137",
       "posted_at": "2026-11-19T04:02:46.804144+00:00"
-    },
-    {
-      "source_url": "fallback://house-guest-red-flag",
-      "title": "What house guest behavior is an instant red flag?",
-      "buffer_post_id": "6afe58f0749099bdc7016156",
-      "posted_at": "2026-11-19T02:03:28.829467+00:00"
     }
   ]
 }
