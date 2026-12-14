@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://tell-friend-partner-flirting",
+      "title": "Would you tell your friend if their partner was flirting with someone else?",
+      "buffer_post_id": "6b1fa2fd409ff95798bdc852",
+      "posted_at": "2026-12-14T08:04:14.066960+00:00"
+    },
+    {
       "source_url": "curated://roommates/is-it-fair-to-split-utilities-evenly-if-one-person-is-always-home",
       "title": "Is it fair to split utilities evenly if one person is always home?",
       "buffer_post_id": "6b1f6ac8bee0e9daae1eb6f2",
@@ -1193,12 +1199,6 @@
       "title": "What is a green flag people do not talk about enough?",
       "buffer_post_id": "6afec93a8b1643f1258173d5",
       "posted_at": "2026-11-19T10:02:34.409393+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/should-people-ask-before-taking-photos-of-friends",
-      "title": "Should people ask before taking photos of friends?",
-      "buffer_post_id": "6afeaf95aeba4abfb1f82ecc",
-      "posted_at": "2026-11-19T08:13:09.422792+00:00"
     }
   ]
 }
