@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://would_you_rather/would-you-rather-be-liked-by-everyone-or-respected-by-everyone",
+      "title": "Would you rather be liked by everyone or respected by everyone?",
+      "buffer_post_id": "6b1ff6f3301c72dfd7e0e071",
+      "posted_at": "2026-12-14T14:02:27.871152+00:00"
+    },
+    {
       "source_url": "curated://etiquette/should-people-take-their-shoes-off-in-every-home",
       "title": "Should people take their shoes off in every home?",
       "buffer_post_id": "6b1fbeb8b16071c04eab7366",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal for friendships to fade without a fight?",
       "buffer_post_id": "6aff1d9ff996b44ffbc5148e",
       "posted_at": "2026-11-19T16:02:39.252841+00:00"
-    },
-    {
-      "source_url": "curated://shopping/should-delivery-fees-make-you-stop-ordering-food",
-      "title": "Should delivery fees make you stop ordering food?",
-      "buffer_post_id": "6aff0172fd08883b646dcbe0",
-      "posted_at": "2026-11-19T14:02:26.346108+00:00"
     }
   ]
 }
