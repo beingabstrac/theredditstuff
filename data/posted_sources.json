@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://etiquette/should-people-take-their-shoes-off-in-every-home",
+      "title": "Should people take their shoes off in every home?",
+      "buffer_post_id": "6b1fbeb8b16071c04eab7366",
+      "posted_at": "2026-12-14T10:02:32.827525+00:00"
+    },
+    {
       "source_url": "fallback://tell-friend-partner-flirting",
       "title": "Would you tell your friend if their partner was flirting with someone else?",
       "buffer_post_id": "6b1fa2fd409ff95798bdc852",
@@ -1193,12 +1199,6 @@
       "title": "Should delivery fees make you stop ordering food?",
       "buffer_post_id": "6aff0172fd08883b646dcbe0",
       "posted_at": "2026-11-19T14:02:26.346108+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-is-a-green-flag-people-do-not-talk-about-enough",
-      "title": "What is a green flag people do not talk about enough?",
-      "buffer_post_id": "6afec93a8b1643f1258173d5",
-      "posted_at": "2026-11-19T10:02:34.409393+00:00"
     }
   ]
 }
