@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://shopping/should-delivery-fees-make-you-stop-ordering-food",
+      "title": "Should delivery fees make you stop ordering food?",
+      "buffer_post_id": "6b20134d9a0d4f4cee28a0c9",
+      "posted_at": "2026-12-14T16:03:26.001624+00:00"
+    },
+    {
       "source_url": "curated://would_you_rather/would-you-rather-be-liked-by-everyone-or-respected-by-everyone",
       "title": "Would you rather be liked by everyone or respected by everyone?",
       "buffer_post_id": "6b1ff6f3301c72dfd7e0e071",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to check the bill when someone else said they split it already?",
       "buffer_post_id": "6aff55e850f2c65930156e2c",
       "posted_at": "2026-11-19T20:02:48.554719+00:00"
-    },
-    {
-      "source_url": "curated://friendship/is-it-normal-for-friendships-to-fade-without-a-fight",
-      "title": "Is it normal for friendships to fade without a fight?",
-      "buffer_post_id": "6aff1d9ff996b44ffbc5148e",
-      "posted_at": "2026-11-19T16:02:39.252841+00:00"
     }
   ]
 }
