@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://money/is-it-rude-to-use-coupons-on-a-date",
+      "title": "Is it rude to use coupons on a date?",
+      "buffer_post_id": "6b20678ecc963722843207e3",
+      "posted_at": "2026-12-14T22:02:54.907539+00:00"
+    },
+    {
       "source_url": "curated://restaurant/is-it-weird-to-order-the-cheapest-thing-on-the-menu",
       "title": "Is it weird to order the cheapest thing on the menu?",
       "buffer_post_id": "6b204b6237086d870910e886",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to split chores exactly without sounding controlling?",
       "buffer_post_id": "6affaa690f5eda1a57b2c704",
       "posted_at": "2026-11-20T02:03:21.522003+00:00"
-    },
-    {
-      "source_url": "curated://texting/should-people-explain-why-they-reply-late",
-      "title": "Should people explain why they reply late?",
-      "buffer_post_id": "6aff71ed0c7aa10395617404",
-      "posted_at": "2026-11-19T22:02:21.881725+00:00"
     }
   ]
 }
