@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://restaurant/is-it-weird-to-order-the-cheapest-thing-on-the-menu",
+      "title": "Is it weird to order the cheapest thing on the menu?",
+      "buffer_post_id": "6b204b6237086d870910e886",
+      "posted_at": "2026-12-14T20:02:43.007529+00:00"
+    },
+    {
       "source_url": "curated://shopping/should-delivery-fees-make-you-stop-ordering-food",
       "title": "Should delivery fees make you stop ordering food?",
       "buffer_post_id": "6b20134d9a0d4f4cee28a0c9",
@@ -1193,12 +1199,6 @@
       "title": "Should people explain why they reply late?",
       "buffer_post_id": "6aff71ed0c7aa10395617404",
       "posted_at": "2026-11-19T22:02:21.881725+00:00"
-    },
-    {
-      "source_url": "fallback://check-split-bill",
-      "title": "Is it rude to check the bill when someone else said they split it already?",
-      "buffer_post_id": "6aff55e850f2c65930156e2c",
-      "posted_at": "2026-11-19T20:02:48.554719+00:00"
     }
   ]
 }
