@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://restaurant/should-the-person-who-chose-the-restaurant-handle-the-booking",
+      "title": "Should the person who chose the restaurant handle the booking?",
+      "buffer_post_id": "6b219ce2c91e8ca822428097",
+      "posted_at": "2026-12-15T20:02:42.234745+00:00"
+    },
+    {
       "source_url": "procedural://shopping/1233",
       "title": "Should people be able to leave a cart behind when people are waiting?",
       "buffer_post_id": "6b2164991629a3ea57d12794",
@@ -1193,12 +1199,6 @@
       "title": "Should plans be confirmed again the day of?",
       "buffer_post_id": "6b00c361d9cbb430a1fce803",
       "posted_at": "2026-11-20T22:02:09.651947+00:00"
-    },
-    {
-      "source_url": "curated://money/would-you-remind-someone-about-five-dollars-they-owe-you",
-      "title": "Would you remind someone about five dollars they owe you?",
-      "buffer_post_id": "6b00a745e3772ee0cf629df0",
-      "posted_at": "2026-11-20T20:02:13.826829+00:00"
     }
   ]
 }
