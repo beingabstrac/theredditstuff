@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://shopping/1233",
+      "title": "Should people be able to leave a cart behind when people are waiting?",
+      "buffer_post_id": "6b2164991629a3ea57d12794",
+      "posted_at": "2026-12-15T16:02:34.212739+00:00"
+    },
+    {
       "source_url": "curated://would_you_rather/would-you-rather-have-free-groceries-or-free-takeout",
       "title": "Would you rather have free groceries or free takeout?",
       "buffer_post_id": "6b21486b183f2a68c448ffd6",
@@ -1193,12 +1199,6 @@
       "title": "Would you remind someone about five dollars they owe you?",
       "buffer_post_id": "6b00a745e3772ee0cf629df0",
       "posted_at": "2026-11-20T20:02:13.826829+00:00"
-    },
-    {
-      "source_url": "procedural://friendship/1054",
-      "title": "Is it weird to expect friends to remember details after they cancel often?",
-      "buffer_post_id": "6b006f4ec9797a17652ad98d",
-      "posted_at": "2026-11-20T16:03:26.568030+00:00"
     }
   ]
 }
