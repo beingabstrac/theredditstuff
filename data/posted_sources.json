@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://check-split-bill",
+      "title": "Is it rude to check the bill when someone else said they split it already?",
+      "buffer_post_id": "6b21b8ffebcb59f2d879a24d",
+      "posted_at": "2026-12-15T22:02:39.840654+00:00"
+    },
+    {
       "source_url": "curated://restaurant/should-the-person-who-chose-the-restaurant-handle-the-booking",
       "title": "Should the person who chose the restaurant handle the booking?",
       "buffer_post_id": "6b219ce2c91e8ca822428097",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to leave laundry in the machine for hours?",
       "buffer_post_id": "6b00fbe69ffbc8503cef0162",
       "posted_at": "2026-11-21T02:03:18.243247+00:00"
-    },
-    {
-      "source_url": "curated://texting/should-plans-be-confirmed-again-the-day-of",
-      "title": "Should plans be confirmed again the day of?",
-      "buffer_post_id": "6b00c361d9cbb430a1fce803",
-      "posted_at": "2026-11-20T22:02:09.651947+00:00"
     }
   ]
 }
