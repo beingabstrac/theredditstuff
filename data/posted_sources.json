@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://would_you_rather/would-you-rather-have-free-groceries-or-free-takeout",
+      "title": "Would you rather have free groceries or free takeout?",
+      "buffer_post_id": "6b21486b183f2a68c448ffd6",
+      "posted_at": "2026-12-15T14:02:19.779787+00:00"
+    },
+    {
       "source_url": "fallback://invite-yourself-plans",
       "title": "Is it weird to invite yourself to plans you heard about?",
       "buffer_post_id": "6b21102d93b2ecb01c78f071",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to expect friends to remember details after they cancel often?",
       "buffer_post_id": "6b006f4ec9797a17652ad98d",
       "posted_at": "2026-11-20T16:03:26.568030+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/1053",
-      "title": "Should people be able to take a call in line without noticing others?",
-      "buffer_post_id": "6b0052e67efc64d5e4249f2c",
-      "posted_at": "2026-11-20T14:02:14.282610+00:00"
     }
   ]
 }
