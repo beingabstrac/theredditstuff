@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/is-leaving-dishes-overnight-normal-or-gross",
+      "title": "Is leaving dishes overnight normal or gross?",
+      "buffer_post_id": "6b20bbc5d80f7d039031421c",
+      "posted_at": "2026-12-15T04:02:14.146893+00:00"
+    },
+    {
       "source_url": "curated://work/what-office-habit-makes-a-normal-day-worse",
       "title": "What office habit makes a normal day worse?",
       "buffer_post_id": "6b20a0218f61f5c2da476059",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to play videos out loud in public?",
       "buffer_post_id": "6afffed0d5f8acdd0d8171b3",
       "posted_at": "2026-11-20T08:03:28.857020+00:00"
-    },
-    {
-      "source_url": "procedural://family/1048",
-      "title": "Is it weird to stop explaining every plan without feeling guilty?",
-      "buffer_post_id": "6affc6540f5eda1a57bdb096",
-      "posted_at": "2026-11-20T04:02:28.546084+00:00"
     }
   ]
 }
