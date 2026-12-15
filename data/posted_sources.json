@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://invite-yourself-plans",
+      "title": "Is it weird to invite yourself to plans you heard about?",
+      "buffer_post_id": "6b21102d93b2ecb01c78f071",
+      "posted_at": "2026-12-15T10:02:21.388044+00:00"
+    },
+    {
       "source_url": "procedural://dating/1229",
       "title": "Would you say something if someone wanted to cancel a date in a serious relationship?",
       "buffer_post_id": "6b20f45ec9b6d3500d933c06",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to take a call in line without noticing others?",
       "buffer_post_id": "6b0052e67efc64d5e4249f2c",
       "posted_at": "2026-11-20T14:02:14.282610+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-everyday-behavior-feels-selfish-immediately",
-      "title": "What everyday behavior feels selfish immediately?",
-      "buffer_post_id": "6b001a9e29e3b73db7386e2c",
-      "posted_at": "2026-11-20T10:02:06.966827+00:00"
     }
   ]
 }
