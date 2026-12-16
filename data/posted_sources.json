@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://would_you_rather/would-you-rather-always-know-when-someone-is-lying-or-always-sound-believable",
+      "title": "Would you rather always know when someone is lying or always sound believable?",
+      "buffer_post_id": "6b2299e19696fa7f52bd021f",
+      "posted_at": "2026-12-16T14:02:09.669955+00:00"
+    },
+    {
       "source_url": "curated://etiquette/is-it-normal-to-take-leftovers-from-a-party",
       "title": "Is it normal to take leftovers from a party?",
       "buffer_post_id": "6b2261a215afc7cfb0abda88",
@@ -1193,12 +1199,6 @@
       "title": "Would you confront a friend who only talks about themselves?",
       "buffer_post_id": "6b01c099d864a011055947aa",
       "posted_at": "2026-11-21T16:02:33.219038+00:00"
-    },
-    {
-      "source_url": "curated://shopping/should-people-return-carts-every-single-time",
-      "title": "Should people return carts every single time?",
-      "buffer_post_id": "6b01a46d0247969092d884c9",
-      "posted_at": "2026-11-21T14:02:21.181457+00:00"
     }
   ]
 }
