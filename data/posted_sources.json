@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://shopping/should-people-return-carts-every-single-time",
+      "title": "Should people return carts every single time?",
+      "buffer_post_id": "6b22b6216c86bfa4f5461ab7",
+      "posted_at": "2026-12-16T16:02:41.824273+00:00"
+    },
+    {
       "source_url": "curated://would_you_rather/would-you-rather-always-know-when-someone-is-lying-or-always-sound-believable",
       "title": "Would you rather always know when someone is lying or always sound believable?",
       "buffer_post_id": "6b2299e19696fa7f52bd021f",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to remind someone they owe money after it happened twice?",
       "buffer_post_id": "6b01f8c08bd84d5966159899",
       "posted_at": "2026-11-21T20:02:08.964511+00:00"
-    },
-    {
-      "source_url": "curated://friendship/would-you-confront-a-friend-who-only-talks-about-themselves",
-      "title": "Would you confront a friend who only talks about themselves?",
-      "buffer_post_id": "6b01c099d864a011055947aa",
-      "posted_at": "2026-11-21T16:02:33.219038+00:00"
     }
   ]
 }
