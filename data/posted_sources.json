@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://dating/1241",
+      "title": "Would you say something if someone wanted to text after a date in a serious relationship?",
+      "buffer_post_id": "6b2245bb49b9282569125a90",
+      "posted_at": "2026-12-16T08:03:08.030428+00:00"
+    },
+    {
       "source_url": "curated://roommates/is-it-rude-to-leave-laundry-in-the-machine-for-hours",
       "title": "Is it rude to leave laundry in the machine for hours?",
       "buffer_post_id": "6b220d615737ad86446508a8",
@@ -1193,12 +1199,6 @@
       "title": "What normal habit becomes annoying very fast?",
       "buffer_post_id": "6b016c2fd9cbb430a138dff1",
       "posted_at": "2026-11-21T10:02:23.981835+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/should-guests-help-clean-up-without-being-asked",
-      "title": "Should guests help clean up without being asked?",
-      "buffer_post_id": "6b01502420a2d09a0ae2d74a",
-      "posted_at": "2026-11-21T08:02:44.214454+00:00"
     }
   ]
 }
