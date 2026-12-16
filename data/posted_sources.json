@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://restaurant/would-you-split-appetizers-if-you-did-not-eat-them",
+      "title": "Would you split appetizers if you did not eat them?",
+      "buffer_post_id": "6b22ee443fa8ea8f4f4713c9",
+      "posted_at": "2026-12-16T20:02:12.651247+00:00"
+    },
+    {
       "source_url": "curated://shopping/should-people-return-carts-every-single-time",
       "title": "Should people return carts every single time?",
       "buffer_post_id": "6b22b6216c86bfa4f5461ab7",
@@ -1193,12 +1199,6 @@
       "title": "Should couples share phone passwords or is that weird?",
       "buffer_post_id": "6b0214f1cc364169c10a69ec",
       "posted_at": "2026-11-21T22:02:25.963985+00:00"
-    },
-    {
-      "source_url": "procedural://money/1068",
-      "title": "Is it rude to remind someone they owe money after it happened twice?",
-      "buffer_post_id": "6b01f8c08bd84d5966159899",
-      "posted_at": "2026-11-21T20:02:08.964511+00:00"
     }
   ]
 }
