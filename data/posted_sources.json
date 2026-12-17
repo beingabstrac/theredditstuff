@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://etiquette/is-it-rude-to-ask-guests-to-leave",
+      "title": "Is it rude to ask guests to leave?",
+      "buffer_post_id": "6b23b31ef4c0163f439ab7a9",
+      "posted_at": "2026-12-17T10:02:06.423999+00:00"
+    },
+    {
       "source_url": "procedural://dating/1253",
       "title": "Would you say something if someone wanted to split the bill on a first date?",
       "buffer_post_id": "6b239746df101201b0e24be1",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to argue over a return when the line is long?",
       "buffer_post_id": "6b02f5f0d5eabfb8ccb1e810",
       "posted_at": "2026-11-22T14:02:24.338311+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-is-a-small-sign-someone-lacks-self-awareness",
-      "title": "What is a small sign someone lacks self awareness?",
-      "buffer_post_id": "6b02bda7cc364169c143d99d",
-      "posted_at": "2026-11-22T10:02:16.137268+00:00"
     }
   ]
 }
