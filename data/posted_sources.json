@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://work/is-it-weird-when-coworkers-act-like-work-is-family",
+      "title": "Is it weird when coworkers act like work is family?",
+      "buffer_post_id": "6b2342dfa514303c4dcb0b20",
+      "posted_at": "2026-12-17T02:03:11.422423+00:00"
+    },
+    {
       "source_url": "fallback://everyday-expensive",
       "title": "What everyday thing became expensive for no good reason?",
       "buffer_post_id": "6b230a588ce3f4b2717bb24f",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to not answer calls immediately when you need rest?",
       "buffer_post_id": "6b026959d5eabfb8cc7e9863",
       "posted_at": "2026-11-22T04:02:33.417852+00:00"
-    },
-    {
-      "source_url": "procedural://roommates/1071",
-      "title": "Should people be able to complain about dishes when guests stay late?",
-      "buffer_post_id": "6b024d84846b0ee907523f6b",
-      "posted_at": "2026-11-22T02:03:48.840492+00:00"
     }
   ]
 }
