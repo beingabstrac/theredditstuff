@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/would-you-label-your-food-in-a-shared-fridge",
+      "title": "Would you label your food in a shared fridge?",
+      "buffer_post_id": "6b235ee97f34d5a51fd3e567",
+      "posted_at": "2026-12-17T04:02:50.052529+00:00"
+    },
+    {
       "source_url": "curated://work/is-it-weird-when-coworkers-act-like-work-is-family",
       "title": "Is it weird when coworkers act like work is family?",
       "buffer_post_id": "6b2342dfa514303c4dcb0b20",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to ask guests to leave?",
       "buffer_post_id": "6b02a198cc364169c139c76b",
       "posted_at": "2026-11-22T08:02:32.539514+00:00"
-    },
-    {
-      "source_url": "procedural://family/1072",
-      "title": "Is it weird to not answer calls immediately when you need rest?",
-      "buffer_post_id": "6b026959d5eabfb8cc7e9863",
-      "posted_at": "2026-11-22T04:02:33.417852+00:00"
     }
   ]
 }
