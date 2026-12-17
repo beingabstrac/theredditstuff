@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://would_you_rather/would-you-rather-never-wait-in-lines-or-never-sit-in-traffic",
+      "title": "Would you rather never wait in lines or never sit in traffic?",
+      "buffer_post_id": "6b23eb5c23d0df237af4af8c",
+      "posted_at": "2026-12-17T14:02:04.887240+00:00"
+    },
+    {
       "source_url": "curated://etiquette/is-it-rude-to-ask-guests-to-leave",
       "title": "Is it rude to ask guests to leave?",
       "buffer_post_id": "6b23b31ef4c0163f439ab7a9",
@@ -1193,12 +1199,6 @@
       "title": "Should friends ask before venting?",
       "buffer_post_id": "6b031229c72676f5e93fa827",
       "posted_at": "2026-11-22T16:02:49.482125+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/1077",
-      "title": "Should people be able to argue over a return when the line is long?",
-      "buffer_post_id": "6b02f5f0d5eabfb8ccb1e810",
-      "posted_at": "2026-11-22T14:02:24.338311+00:00"
     }
   ]
 }
