@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://shopping/1257",
+      "title": "Should people be able to block an aisle with friends nearby?",
+      "buffer_post_id": "6b24078a43faec031b7c3cd0",
+      "posted_at": "2026-12-17T16:02:18.359814+00:00"
+    },
+    {
       "source_url": "curated://would_you_rather/would-you-rather-never-wait-in-lines-or-never-sit-in-traffic",
       "title": "Would you rather never wait in lines or never sit in traffic?",
       "buffer_post_id": "6b23eb5c23d0df237af4af8c",
@@ -1193,12 +1199,6 @@
       "title": "Would you lend money to a friend who still owes other people?",
       "buffer_post_id": "6b034a53d864a01105efff63",
       "posted_at": "2026-11-22T20:02:27.882310+00:00"
-    },
-    {
-      "source_url": "curated://friendship/should-friends-ask-before-venting",
-      "title": "Should friends ask before venting?",
-      "buffer_post_id": "6b031229c72676f5e93fa827",
-      "posted_at": "2026-11-22T16:02:49.482125+00:00"
     }
   ]
 }
