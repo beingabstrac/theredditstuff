@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://lend-money-friend-owes",
+      "title": "Would you lend money to a friend who still owes other people?",
+      "buffer_post_id": "6b245be0fe56bf747ccc6bb3",
+      "posted_at": "2026-12-17T22:02:08.223152+00:00"
+    },
+    {
       "source_url": "fallback://restaurant-hard-to-be-around",
       "title": "What restaurant behavior tells you someone is hard to be around?",
       "buffer_post_id": "6b243fd922e2ae60a18691dd",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to take long showers when you share a bathroom?",
       "buffer_post_id": "6b039f0d846b0ee907d58c86",
       "posted_at": "2026-11-23T02:03:57.266473+00:00"
-    },
-    {
-      "source_url": "curated://texting/is-double-texting-desperate-or-normal",
-      "title": "Is double texting desperate or normal?",
-      "buffer_post_id": "6b036652c72676f5e9636154",
-      "posted_at": "2026-11-22T22:01:54.886302+00:00"
     }
   ]
 }
