@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://restaurant-hard-to-be-around",
+      "title": "What restaurant behavior tells you someone is hard to be around?",
+      "buffer_post_id": "6b243fd922e2ae60a18691dd",
+      "posted_at": "2026-12-17T20:02:33.646906+00:00"
+    },
+    {
       "source_url": "procedural://shopping/1257",
       "title": "Should people be able to block an aisle with friends nearby?",
       "buffer_post_id": "6b24078a43faec031b7c3cd0",
@@ -1193,12 +1199,6 @@
       "title": "Is double texting desperate or normal?",
       "buffer_post_id": "6b036652c72676f5e9636154",
       "posted_at": "2026-11-22T22:01:54.886302+00:00"
-    },
-    {
-      "source_url": "fallback://lend-money-friend-owes",
-      "title": "Would you lend money to a friend who still owes other people?",
-      "buffer_post_id": "6b034a53d864a01105efff63",
-      "posted_at": "2026-11-22T20:02:27.882310+00:00"
     }
   ]
 }
