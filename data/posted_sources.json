@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://restaurant/1271",
+      "title": "Would you say something if someone wanted to take a call at dinner when the table is full?",
+      "buffer_post_id": "6b25916f1b94594abeae6699",
+      "posted_at": "2026-12-18T20:02:55.905214+00:00"
+    },
+    {
       "source_url": "procedural://shopping/1269",
       "title": "Should people be able to argue over a return with friends nearby?",
       "buffer_post_id": "6b255905b0080467bdb4f3e4",
@@ -1193,12 +1199,6 @@
       "title": "What makes a group chat instantly annoying?",
       "buffer_post_id": "6b04ba0f58d65b8ef8d17449",
       "posted_at": "2026-11-23T22:11:27.746733+00:00"
-    },
-    {
-      "source_url": "procedural://money/1092",
-      "title": "Is it rude to skip plans because of cost after it happened twice?",
-      "buffer_post_id": "6b049bd1f813b76df1dcccdc",
-      "posted_at": "2026-11-23T20:02:25.632504+00:00"
     }
   ]
 }
