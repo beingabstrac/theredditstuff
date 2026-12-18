@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/is-it-rude-to-take-long-showers-when-you-share-a-bathroom",
+      "title": "Is it rude to take long showers when you share a bathroom?",
+      "buffer_post_id": "6b24b04e9ad967ec1eedbba2",
+      "posted_at": "2026-12-18T04:02:22.452979+00:00"
+    },
+    {
       "source_url": "curated://work/would-you-tell-a-coworker-they-are-talking-too-loudly",
       "title": "Would you tell a coworker they are talking too loudly?",
       "buffer_post_id": "6b249489fe56bf747cdf9d54",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to not offer guests a drink?",
       "buffer_post_id": "6b03f3684d584ce2682fa349",
       "posted_at": "2026-11-23T08:03:52.558631+00:00"
-    },
-    {
-      "source_url": "curated://family/is-it-rude-to-not-answer-family-calls-immediately",
-      "title": "Is it rude to not answer family calls immediately?",
-      "buffer_post_id": "6b03bafad864a011051c6e4a",
-      "posted_at": "2026-11-23T04:03:06.994037+00:00"
     }
   ]
 }
