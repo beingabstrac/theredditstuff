@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://money/is-it-awkward-to-say-a-restaurant-is-too-expensive",
+      "title": "Is it awkward to say a restaurant is too expensive?",
+      "buffer_post_id": "6b25ad4cbbeddcdd5050239c",
+      "posted_at": "2026-12-18T22:01:48.228954+00:00"
+    },
+    {
       "source_url": "procedural://restaurant/1271",
       "title": "Would you say something if someone wanted to take a call at dinner when the table is full?",
       "buffer_post_id": "6b25916f1b94594abeae6699",
@@ -1193,12 +1199,6 @@
       "title": "Should roommates warn before bringing guests over?",
       "buffer_post_id": "6b04f07fbc151fa8ad15ac80",
       "posted_at": "2026-11-24T02:03:43.486851+00:00"
-    },
-    {
-      "source_url": "fallback://group-chat-annoying",
-      "title": "What makes a group chat instantly annoying?",
-      "buffer_post_id": "6b04ba0f58d65b8ef8d17449",
-      "posted_at": "2026-11-23T22:11:27.746733+00:00"
     }
   ]
 }
