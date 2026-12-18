@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://etiquette/should-guests-help-clean-up-without-being-asked",
+      "title": "Should guests help clean up without being asked?",
+      "buffer_post_id": "6b2504add38ef6b539307684",
+      "posted_at": "2026-12-18T10:02:21.777025+00:00"
+    },
+    {
       "source_url": "procedural://dating/1265",
       "title": "Would you say something if someone wanted to need alone time on a first date?",
       "buffer_post_id": "6b24e8a7b91efb23172214f4",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to leave a cart behind when the line is long?",
       "buffer_post_id": "6b04477adddd745fc6d7bab7",
       "posted_at": "2026-11-23T14:02:35.156107+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/1087",
-      "title": "Is it normal to notice constant interrupting after it happens twice?",
-      "buffer_post_id": "6b040f28a76f4118d372950c",
-      "posted_at": "2026-11-23T10:02:16.538356+00:00"
     }
   ]
 }
