@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://dating/1265",
+      "title": "Would you say something if someone wanted to need alone time on a first date?",
+      "buffer_post_id": "6b24e8a7b91efb23172214f4",
+      "posted_at": "2026-12-18T08:02:47.621666+00:00"
+    },
+    {
       "source_url": "curated://roommates/is-it-rude-to-take-long-showers-when-you-share-a-bathroom",
       "title": "Is it rude to take long showers when you share a bathroom?",
       "buffer_post_id": "6b24b04e9ad967ec1eedbba2",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to notice constant interrupting after it happens twice?",
       "buffer_post_id": "6b040f28a76f4118d372950c",
       "posted_at": "2026-11-23T10:02:16.538356+00:00"
-    },
-    {
-      "source_url": "curated://etiquette/is-it-normal-to-not-offer-guests-a-drink",
-      "title": "Is it normal to not offer guests a drink?",
-      "buffer_post_id": "6b03f3684d584ce2682fa349",
-      "posted_at": "2026-11-23T08:03:52.558631+00:00"
     }
   ]
 }
