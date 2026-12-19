@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://work/is-it-fair-to-ignore-messages-during-vacation",
+      "title": "Is it fair to ignore messages during vacation?",
+      "buffer_post_id": "6b25e5dd2b6ec5ec49525bc8",
+      "posted_at": "2026-12-19T02:03:09.524967+00:00"
+    },
+    {
       "source_url": "curated://money/is-it-awkward-to-say-a-restaurant-is-too-expensive",
       "title": "Is it awkward to say a restaurant is too expensive?",
       "buffer_post_id": "6b25ad4cbbeddcdd5050239c",
@@ -1193,12 +1199,6 @@
       "title": "Would you tell family to stop commenting on your life?",
       "buffer_post_id": "6b050c6d6734c08a26ade258",
       "posted_at": "2026-11-24T04:02:53.802883+00:00"
-    },
-    {
-      "source_url": "curated://roommates/should-roommates-warn-before-bringing-guests-over",
-      "title": "Should roommates warn before bringing guests over?",
-      "buffer_post_id": "6b04f07fbc151fa8ad15ac80",
-      "posted_at": "2026-11-24T02:03:43.486851+00:00"
     }
   ]
 }
