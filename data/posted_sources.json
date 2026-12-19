@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://etiquette/is-it-rude-to-play-videos-out-loud-in-public",
+      "title": "Is it rude to play videos out loud in public?",
+      "buffer_post_id": "6b265600d0c4ec9f2a50d84c",
+      "posted_at": "2026-12-19T10:01:36.237963+00:00"
+    },
+    {
       "source_url": "procedural://dating/1277",
       "title": "Would you say something if someone wanted to cancel a date on a first date?",
       "buffer_post_id": "6b263a00b69b913abbaf4c62",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to take forever at self checkout?",
       "buffer_post_id": "6b0598ec6f38a5917eebea58",
       "posted_at": "2026-11-24T14:02:20.391369+00:00"
-    },
-    {
-      "source_url": "curated://red_flags/what-habit-makes-someone-look-inconsiderate",
-      "title": "What habit makes someone look inconsiderate?",
-      "buffer_post_id": "6b0560a6637ab97445e0fb78",
-      "posted_at": "2026-11-24T10:02:15.068795+00:00"
     }
   ]
 }
