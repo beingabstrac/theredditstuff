@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://roommates/should-roommates-warn-before-bringing-guests-over",
+      "title": "Should roommates warn before bringing guests over?",
+      "buffer_post_id": "6b2601ceb69b913abb9de5f7",
+      "posted_at": "2026-12-19T04:02:22.633303+00:00"
+    },
+    {
       "source_url": "curated://work/is-it-fair-to-ignore-messages-during-vacation",
       "title": "Is it fair to ignore messages during vacation?",
       "buffer_post_id": "6b25e5dd2b6ec5ec49525bc8",
@@ -1193,12 +1199,6 @@
       "title": "What small lie does everyone tell?",
       "buffer_post_id": "6b0544e331056e7b6e85c38d",
       "posted_at": "2026-11-24T08:03:47.156895+00:00"
-    },
-    {
-      "source_url": "curated://family/would-you-tell-family-to-stop-commenting-on-your-life",
-      "title": "Would you tell family to stop commenting on your life?",
-      "buffer_post_id": "6b050c6d6734c08a26ade258",
-      "posted_at": "2026-11-24T04:02:53.802883+00:00"
     }
   ]
 }
