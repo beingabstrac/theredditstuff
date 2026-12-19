@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://restaurant/1283",
+      "title": "Would you say something if someone wanted to order the cheapest thing when the table is full?",
+      "buffer_post_id": "6b26e2cfba690c34a1f71405",
+      "posted_at": "2026-12-19T20:02:23.498368+00:00"
+    },
+    {
       "source_url": "curated://shopping/is-it-rude-to-take-forever-at-self-checkout",
       "title": "Is it rude to take forever at self checkout?",
       "buffer_post_id": "6b26aa8b425e7504c442ecd2",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to reply late when nothing is urgent?",
       "buffer_post_id": "6b06099d917199a4e168553d",
       "posted_at": "2026-11-24T22:03:10.057294+00:00"
-    },
-    {
-      "source_url": "procedural://money/1104",
-      "title": "Is it rude to ask the price without making it awkward?",
-      "buffer_post_id": "6b05ed4f3fa14bcb90bf233f",
-      "posted_at": "2026-11-24T20:02:23.474088+00:00"
     }
   ]
 }
