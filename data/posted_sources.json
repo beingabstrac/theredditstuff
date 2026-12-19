@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://would_you_rather/1280",
+      "title": "Would you rather be respected or liked with no explanation?",
+      "buffer_post_id": "6b268e447424fca923e19601",
+      "posted_at": "2026-12-19T14:01:40.626535+00:00"
+    },
+    {
       "source_url": "curated://etiquette/is-it-rude-to-play-videos-out-loud-in-public",
       "title": "Is it rude to play videos out loud in public?",
       "buffer_post_id": "6b265600d0c4ec9f2a50d84c",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to not include every friend in every hangout?",
       "buffer_post_id": "6b05b52d4181e8048fa667db",
       "posted_at": "2026-11-24T16:02:54.145566+00:00"
-    },
-    {
-      "source_url": "curated://shopping/is-it-rude-to-take-forever-at-self-checkout",
-      "title": "Is it rude to take forever at self checkout?",
-      "buffer_post_id": "6b0598ec6f38a5917eebea58",
-      "posted_at": "2026-11-24T14:02:20.391369+00:00"
     }
   ]
 }
