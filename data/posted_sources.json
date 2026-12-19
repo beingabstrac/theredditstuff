@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://dating/1277",
+      "title": "Would you say something if someone wanted to cancel a date on a first date?",
+      "buffer_post_id": "6b263a00b69b913abbaf4c62",
+      "posted_at": "2026-12-19T08:02:08.629258+00:00"
+    },
+    {
       "source_url": "curated://roommates/should-roommates-warn-before-bringing-guests-over",
       "title": "Should roommates warn before bringing guests over?",
       "buffer_post_id": "6b2601ceb69b913abb9de5f7",
@@ -1193,12 +1199,6 @@
       "title": "What habit makes someone look inconsiderate?",
       "buffer_post_id": "6b0560a6637ab97445e0fb78",
       "posted_at": "2026-11-24T10:02:15.068795+00:00"
-    },
-    {
-      "source_url": "fallback://small-lie-everyone-tells",
-      "title": "What small lie does everyone tell?",
-      "buffer_post_id": "6b0544e331056e7b6e85c38d",
-      "posted_at": "2026-11-24T08:03:47.156895+00:00"
     }
   ]
 }
