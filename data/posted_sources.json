@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://shopping/is-it-rude-to-take-forever-at-self-checkout",
+      "title": "Is it rude to take forever at self checkout?",
+      "buffer_post_id": "6b26aa8b425e7504c442ecd2",
+      "posted_at": "2026-12-19T16:02:19.239493+00:00"
+    },
+    {
       "source_url": "procedural://would_you_rather/1280",
       "title": "Would you rather be respected or liked with no explanation?",
       "buffer_post_id": "6b268e447424fca923e19601",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to ask the price without making it awkward?",
       "buffer_post_id": "6b05ed4f3fa14bcb90bf233f",
       "posted_at": "2026-11-24T20:02:23.474088+00:00"
-    },
-    {
-      "source_url": "curated://friendship/is-it-rude-to-not-include-every-friend-in-every-hangout",
-      "title": "Is it rude to not include every friend in every hangout?",
-      "buffer_post_id": "6b05b52d4181e8048fa667db",
-      "posted_at": "2026-11-24T16:02:54.145566+00:00"
     }
   ]
 }
