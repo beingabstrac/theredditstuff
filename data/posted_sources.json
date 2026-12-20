@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://would_you_rather/1292",
+      "title": "Would you rather get honest advice or quiet support with no explanation?",
+      "buffer_post_id": "6b27dfef1ade8fa5409c30e2",
+      "posted_at": "2026-12-20T14:02:23.923986+00:00"
+    },
+    {
       "source_url": "fallback://small-lie-everyone-tells",
       "title": "What small lie does everyone tell?",
       "buffer_post_id": "6b27a7be544619e160fb946a",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to ask before venting if it feels one-sided?",
       "buffer_post_id": "6b0706a17aa90f117d3f9703",
       "posted_at": "2026-11-25T16:02:42.247129+00:00"
-    },
-    {
-      "source_url": "curated://shopping/would-you-say-something-to-someone-cutting-a-line",
-      "title": "Would you say something to someone cutting a line?",
-      "buffer_post_id": "6b06ea67232e485be0c8e4b6",
-      "posted_at": "2026-11-25T14:02:15.339559+00:00"
     }
   ]
 }
