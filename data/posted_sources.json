@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://dating/1289",
+      "title": "Would you say something if someone wanted to text after a date on a first date?",
+      "buffer_post_id": "6b278b8fc7a6e541bd1d3158",
+      "posted_at": "2026-12-20T08:02:23.652699+00:00"
+    },
+    {
       "source_url": "fallback://roommate-habit-move-out",
       "title": "What roommate habit would make you move out immediately?",
       "buffer_post_id": "6b27535c8853afb10b06aa7f",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to notice how someone treats staff without overthinking it?",
       "buffer_post_id": "6b06b24659ee21d01df732f3",
       "posted_at": "2026-11-25T10:02:47.119577+00:00"
-    },
-    {
-      "source_url": "fallback://rude-pretend-honest",
-      "title": "What is rude but people pretend is just being honest?",
-      "buffer_post_id": "6b069646c68d7845a492f1b6",
-      "posted_at": "2026-11-25T08:03:18.671223+00:00"
     }
   ]
 }
