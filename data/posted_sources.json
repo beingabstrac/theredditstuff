@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://work/is-it-rude-to-leave-work-exactly-on-time",
+      "title": "Is it rude to leave work exactly on time?",
+      "buffer_post_id": "6b27374d8853afb10bfe076f",
+      "posted_at": "2026-12-20T02:02:53.261302+00:00"
+    },
+    {
       "source_url": "curated://money/would-you-remind-someone-about-five-dollars-they-owe-you",
       "title": "Would you remind someone about five dollars they owe you?",
       "buffer_post_id": "6b26fed38853afb10becb545",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to set boundaries if they get offended?",
       "buffer_post_id": "6b065dfd22dfb7833a7a7c3a",
       "posted_at": "2026-11-25T04:03:09.201922+00:00"
-    },
-    {
-      "source_url": "procedural://roommates/1107",
-      "title": "Should people be able to label your food if nobody else cleans?",
-      "buffer_post_id": "6b064206a8becebb7751a1fe",
-      "posted_at": "2026-11-25T02:03:50.286238+00:00"
     }
   ]
 }
