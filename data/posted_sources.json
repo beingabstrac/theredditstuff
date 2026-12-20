@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://money/is-it-rude-to-ask-the-price-before-agreeing-to-plans",
+      "title": "Is it rude to ask the price before agreeing to plans?",
+      "buffer_post_id": "6b2850cfe5e3a1422b2db52b",
+      "posted_at": "2026-12-20T22:03:59.975702+00:00"
+    },
+    {
       "source_url": "procedural://restaurant/1295",
       "title": "Would you say something if someone wanted to share food without asking when the table is full?",
       "buffer_post_id": "6b2834468a72b0de190b249d",
@@ -1193,12 +1199,6 @@
       "title": "Should quiet hours exist in shared apartments?",
       "buffer_post_id": "6b079396b96dd8d3517e025d",
       "posted_at": "2026-11-26T02:04:06.695984+00:00"
-    },
-    {
-      "source_url": "curated://texting/is-it-normal-to-take-a-day-to-reply-to-casual-messages",
-      "title": "Is it normal to take a day to reply to casual messages?",
-      "buffer_post_id": "6b075af9b8e2338b8567f916",
-      "posted_at": "2026-11-25T22:02:33.469152+00:00"
     }
   ]
 }
