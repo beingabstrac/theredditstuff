@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://small-lie-everyone-tells",
+      "title": "What small lie does everyone tell?",
+      "buffer_post_id": "6b27a7be544619e160fb946a",
+      "posted_at": "2026-12-20T10:02:39.007704+00:00"
+    },
+    {
       "source_url": "procedural://dating/1289",
       "title": "Would you say something if someone wanted to text after a date on a first date?",
       "buffer_post_id": "6b278b8fc7a6e541bd1d3158",
@@ -1193,12 +1199,6 @@
       "title": "Would you say something to someone cutting a line?",
       "buffer_post_id": "6b06ea67232e485be0c8e4b6",
       "posted_at": "2026-11-25T14:02:15.339559+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/1111",
-      "title": "Is it normal to notice how someone treats staff without overthinking it?",
-      "buffer_post_id": "6b06b24659ee21d01df732f3",
-      "posted_at": "2026-11-25T10:02:47.119577+00:00"
     }
   ]
 }
