@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://restaurant/1295",
+      "title": "Would you say something if someone wanted to share food without asking when the table is full?",
+      "buffer_post_id": "6b2834468a72b0de190b249d",
+      "posted_at": "2026-12-20T20:02:14.768798+00:00"
+    },
+    {
       "source_url": "curated://shopping/would-you-say-something-to-someone-cutting-a-line",
       "title": "Would you say something to someone cutting a line?",
       "buffer_post_id": "6b27fc00544619e1601ccffb",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to take a day to reply to casual messages?",
       "buffer_post_id": "6b075af9b8e2338b8567f916",
       "posted_at": "2026-11-25T22:02:33.469152+00:00"
-    },
-    {
-      "source_url": "curated://money/is-it-rude-to-ask-the-price-before-agreeing-to-plans",
-      "title": "Is it rude to ask the price before agreeing to plans?",
-      "buffer_post_id": "6b073ecda7531375d6051202",
-      "posted_at": "2026-11-25T20:02:21.619504+00:00"
     }
   ]
 }
