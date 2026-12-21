@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://dating/1301",
+      "title": "Would you say something if someone wanted to split the bill without making it a big deal?",
+      "buffer_post_id": "6b28dd4a1ade8fa540f665bc",
+      "posted_at": "2026-12-21T08:03:22.812011+00:00"
+    },
+    {
       "source_url": "fallback://house-guest-red-flag",
       "title": "What house guest behavior is an instant red flag?",
       "buffer_post_id": "6b28a510544619e1605ba977",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to pull back after one weird moment without overthinking it?",
       "buffer_post_id": "6b080588b56cc066e5ba99d9",
       "posted_at": "2026-11-26T10:10:16.985381+00:00"
-    },
-    {
-      "source_url": "procedural://etiquette/1122",
-      "title": "Is it rude to play videos out loud if everyone else is comfortable?",
-      "buffer_post_id": "6b07e7bad96a331f4a703ca9",
-      "posted_at": "2026-11-26T08:03:06.243307+00:00"
     }
   ]
 }
