@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://money/would-you-stop-inviting-a-friend-who-never-pays-on-time",
+      "title": "Would you stop inviting a friend who never pays on time?",
+      "buffer_post_id": "6b29a1dede49ca2bc5faf296",
+      "posted_at": "2026-12-21T22:02:07.684984+00:00"
+    },
+    {
       "source_url": "procedural://restaurant/1307",
       "title": "Would you say something if someone wanted to complain loudly during a first meetup?",
       "buffer_post_id": "6b2985c1c68fac9a27b4f170",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to wear headphones at home when someone is talking nearby?",
       "buffer_post_id": "6b08e50170e2a88e2ceb624b",
       "posted_at": "2026-11-27T02:03:45.376339+00:00"
-    },
-    {
-      "source_url": "fallback://reply-to-texts-hours",
-      "title": "Is it normal to not reply to texts for hours?",
-      "buffer_post_id": "6b08ac772b711838a8bc8171",
-      "posted_at": "2026-11-26T22:02:31.932066+00:00"
     }
   ]
 }
