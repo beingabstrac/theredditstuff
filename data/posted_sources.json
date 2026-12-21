@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://shopping/1305",
+      "title": "Should people be able to block an aisle if staff have to fix it?",
+      "buffer_post_id": "6b294da98af02cd4f30f8ffb",
+      "posted_at": "2026-12-21T16:02:50.483522+00:00"
+    },
+    {
       "source_url": "procedural://would_you_rather/1304",
       "title": "Would you rather always be early or exactly on time but everyone knows your choice?",
       "buffer_post_id": "6b29315a454f2bd7bd5ecc2f",
@@ -1193,12 +1199,6 @@
       "title": "Would you stop inviting a friend who never pays on time?",
       "buffer_post_id": "6b0890571fa409158294853f",
       "posted_at": "2026-11-26T20:02:32.166576+00:00"
-    },
-    {
-      "source_url": "procedural://friendship/1126",
-      "title": "Is it weird to keep score of favors if it feels one-sided?",
-      "buffer_post_id": "6b0858179f3ae7d1657cbd73",
-      "posted_at": "2026-11-26T16:02:31.315144+00:00"
     }
   ]
 }
