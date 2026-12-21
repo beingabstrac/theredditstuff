@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://house-guest-red-flag",
+      "title": "What house guest behavior is an instant red flag?",
+      "buffer_post_id": "6b28a510544619e1605ba977",
+      "posted_at": "2026-12-21T04:03:28.296541+00:00"
+    },
+    {
       "source_url": "curated://work/is-it-annoying-when-coworkers-ask-questions-they-could-search",
       "title": "Is it annoying when coworkers ask questions they could search?",
       "buffer_post_id": "6b2888def2c012c1b798234f",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to play videos out loud if everyone else is comfortable?",
       "buffer_post_id": "6b07e7bad96a331f4a703ca9",
       "posted_at": "2026-11-26T08:03:06.243307+00:00"
-    },
-    {
-      "source_url": "curated://family/should-parents-call-before-visiting-adult-children",
-      "title": "Should parents call before visiting adult children?",
-      "buffer_post_id": "6b07af5507071a606751944e",
-      "posted_at": "2026-11-26T04:02:29.567242+00:00"
     }
   ]
 }
