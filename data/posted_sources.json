@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://would_you_rather/1304",
+      "title": "Would you rather always be early or exactly on time but everyone knows your choice?",
+      "buffer_post_id": "6b29315a454f2bd7bd5ecc2f",
+      "posted_at": "2026-12-21T14:02:03.274281+00:00"
+    },
+    {
       "source_url": "curated://etiquette/should-people-ask-before-taking-photos-of-friends",
       "title": "Should people ask before taking photos of friends?",
       "buffer_post_id": "6b28f914209affe31426e78c",
@@ -1193,12 +1199,6 @@
       "title": "Is it weird to keep score of favors if it feels one-sided?",
       "buffer_post_id": "6b0858179f3ae7d1657cbd73",
       "posted_at": "2026-11-26T16:02:31.315144+00:00"
-    },
-    {
-      "source_url": "procedural://shopping/1125",
-      "title": "Should people be able to argue over a return after changing your mind?",
-      "buffer_post_id": "6b083bd9e1a214b89bdcdee6",
-      "posted_at": "2026-11-26T14:02:01.816423+00:00"
     }
   ]
 }
