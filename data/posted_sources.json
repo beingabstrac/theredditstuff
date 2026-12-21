@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "procedural://restaurant/1307",
+      "title": "Would you say something if someone wanted to complain loudly during a first meetup?",
+      "buffer_post_id": "6b2985c1c68fac9a27b4f170",
+      "posted_at": "2026-12-21T20:02:09.218507+00:00"
+    },
+    {
       "source_url": "procedural://shopping/1305",
       "title": "Should people be able to block an aisle if staff have to fix it?",
       "buffer_post_id": "6b294da98af02cd4f30f8ffb",
@@ -1193,12 +1199,6 @@
       "title": "Is it normal to not reply to texts for hours?",
       "buffer_post_id": "6b08ac772b711838a8bc8171",
       "posted_at": "2026-11-26T22:02:31.932066+00:00"
-    },
-    {
-      "source_url": "curated://money/would-you-stop-inviting-a-friend-who-never-pays-on-time",
-      "title": "Would you stop inviting a friend who never pays on time?",
-      "buffer_post_id": "6b0890571fa409158294853f",
-      "posted_at": "2026-11-26T20:02:32.166576+00:00"
     }
   ]
 }
