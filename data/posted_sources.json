@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "curated://etiquette/should-people-ask-before-taking-photos-of-friends",
+      "title": "Should people ask before taking photos of friends?",
+      "buffer_post_id": "6b28f914209affe31426e78c",
+      "posted_at": "2026-12-21T10:01:56.500831+00:00"
+    },
+    {
       "source_url": "procedural://dating/1301",
       "title": "Would you say something if someone wanted to split the bill without making it a big deal?",
       "buffer_post_id": "6b28dd4a1ade8fa540f665bc",
@@ -1193,12 +1199,6 @@
       "title": "Should people be able to argue over a return after changing your mind?",
       "buffer_post_id": "6b083bd9e1a214b89bdcdee6",
       "posted_at": "2026-11-26T14:02:01.816423+00:00"
-    },
-    {
-      "source_url": "procedural://red_flags/1123",
-      "title": "Is it normal to pull back after one weird moment without overthinking it?",
-      "buffer_post_id": "6b080588b56cc066e5ba99d9",
-      "posted_at": "2026-11-26T10:10:16.985381+00:00"
     }
   ]
 }
