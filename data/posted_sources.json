@@ -1,6 +1,12 @@
 {
   "posted": [
     {
+      "source_url": "fallback://headphones-at-home-rude",
+      "title": "Is it rude to wear headphones at home when someone is talking nearby?",
+      "buffer_post_id": "6b29f65f57f52dcb11f8be4a",
+      "posted_at": "2026-12-22T04:02:39.304768+00:00"
+    },
+    {
       "source_url": "curated://work/would-you-cover-for-a-coworker-who-is-always-late",
       "title": "Would you cover for a coworker who is always late?",
       "buffer_post_id": "6b29da858ce2727aa112dc58",
@@ -1193,12 +1199,6 @@
       "title": "Is it rude to cancel plans by text?",
       "buffer_post_id": "6b09394f062ed764a8f6f0d0",
       "posted_at": "2026-11-27T08:03:27.563959+00:00"
-    },
-    {
-      "source_url": "procedural://family/1132",
-      "title": "Is it weird to refuse a family favor if they get offended?",
-      "buffer_post_id": "6b0900cc062ed764a8e0097c",
-      "posted_at": "2026-11-27T04:02:20.376724+00:00"
     }
   ]
 }
